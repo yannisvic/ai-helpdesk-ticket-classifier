@@ -1,0 +1,1201 @@
+ticket_id,ticket_text,category,priority,department,created_at,status
+1,Several users cannot access the internal portal and I need assistance as soon as possible.,Network,High,Network Team,2025-05-20,Closed
+2,I received a suspicious email asking for my password after restarting the device.,Security,Critical,Security Team,2025-10-04,In Progress
+3,My MFA code is not accepted on my laptop.,Access / Accounts,Medium,Service Desk,2025-10-10,Closed
+4,My keyboard stops responding randomly on my laptop.,Hardware,Medium,Desktop Support,2025-12-08,In Progress
+5,I cannot connect to the office WiFi at the office.,Network,Medium,Network Team,2025-10-16,In Progress
+6,The VPN disconnects every few minutes while connected to the company network.,Network,High,Network Team,2025-03-26,Open
+7,I cannot send emails outside the company during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-12-31,In Progress
+8,The network printer is offline and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-02-27,Closed
+9,I have a technical question about my workstation.,Other,Low,Service Desk,2025-01-13,In Progress
+10,The printer driver is missing after restarting the device.,Printer,Medium,Desktop Support,2025-10-22,Closed
+11,I received a suspicious attachment from an unknown sender during working hours.,Security,Critical,Security Team,2025-12-31,Open
+12,The scanner function is not working while connected to the company network.,Printer,High,Desktop Support,2025-08-31,Closed
+13,A user clicked on a phishing link while connected to the company network.,Security,Critical,Security Team,2025-03-03,Closed
+14,The reporting tool crashes when exporting files while connected to the company network.,Software,Medium,Application Support,2025-09-02,Open
+15,The system reported a possible security incident and it affects my daily work.,Security,Critical,Security Team,2025-08-15,In Progress
+16,The latest update caused the program to stop working after restarting the device.,Software,Medium,Application Support,2025-09-12,Open
+17,Scanned documents are not being sent by email after restarting the device.,Printer,Medium,Desktop Support,2025-08-06,In Progress
+18,Network drives are not reachable on my laptop.,Network,High,Network Team,2025-03-14,Closed
+19,A file may have been infected with malware while connected to the company network.,Security,Critical,Security Team,2025-11-14,In Progress
+20,The system reported a possible security incident.,Security,Critical,Security Team,2025-04-08,In Progress
+21,The VPN connection fails after login after the latest update.,Network,High,Network Team,2025-10-31,In Progress
+22,My account permissions are incorrect and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-04-02,In Progress
+23,The CRM application freezes when I open customer records on my laptop.,Software,Medium,Application Support,2025-10-26,In Progress
+24,The external mouse is not working and it affects my daily work.,Hardware,High,Desktop Support,2025-09-24,In Progress
+25,I cannot log in to the company portal after restarting the device.,Access / Accounts,High,Service Desk,2025-09-14,Open
+26,I need general support from the IT department since this morning.,Other,Low,Service Desk,2025-05-23,In Progress
+27,The Ethernet connection is not working on my desk.,Network,High,Network Team,2025-02-16,Open
+28,Microsoft Teams does not sync my calendar when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-02-18,In Progress
+29,My keyboard stops responding randomly during working hours.,Hardware,Medium,Desktop Support,2025-06-20,Open
+30,I cannot install the latest software update during working hours.,Software,Medium,Application Support,2025-12-15,Closed
+31,My user permissions are missing after role change at the office.,Access / Accounts,Medium,Service Desk,2025-10-12,Open
+32,OneDrive shows sync errors since this morning.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-07-19,Open
+33,There is an unusual login alert on my account when working remotely.,Security,High,Security Team,2025-12-28,Closed
+34,Network drives are not reachable since this morning.,Network,High,Network Team,2025-12-28,In Progress
+35,The ERP system does not load correctly and it affects my daily work.,Software,Medium,Application Support,2025-09-30,Open
+36,The printer prints blank pages after restarting the device.,Printer,Medium,Desktop Support,2025-04-24,Open
+37,I need help with a general IT request while connected to the company network.,Other,Low,Service Desk,2025-02-18,Open
+38,Network drives are not reachable while connected to the company network.,Network,High,Network Team,2025-06-09,Open
+39,The issue does not fit any standard category and it affects my daily work.,Other,Medium,Service Desk,2025-01-14,Open
+40,Microsoft Teams does not sync my calendar.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-07-17,Open
+41,A business application is running very slowly while connected to the company network.,Software,Medium,Application Support,2025-12-02,In Progress
+42,I cannot authenticate with my company credentials and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-11-10,Open
+43,The accounting software closes unexpectedly at the office.,Software,Medium,Application Support,2025-01-15,In Progress
+44,There is an unusual login alert on my account during working hours.,Security,High,Security Team,2025-12-12,In Progress
+45,The printer prints blank pages and it affects my daily work.,Printer,Medium,Desktop Support,2025-01-29,Closed
+46,Network drives are not reachable and it affects my daily work.,Network,High,Network Team,2025-12-09,Closed
+47,My account is locked after multiple login attempts when working remotely.,Access / Accounts,Medium,Service Desk,2025-06-05,Closed
+48,OneDrive shows sync errors and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-12-26,In Progress
+49,The internet connection drops during video calls after the latest update.,Network,Medium,Network Team,2025-11-27,In Progress
+50,The shared mailbox is not visible in Outlook after restarting the device.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-28,In Progress
+51,The second monitor shows no signal while connected to the company network.,Hardware,Medium,Desktop Support,2025-01-03,Open
+52,Outlook search does not return results during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-01-11,In Progress
+53,The docking station is not charging my laptop while connected to the company network.,Hardware,Medium,Desktop Support,2025-04-17,In Progress
+54,I cannot access the HR system when working remotely.,Access / Accounts,High,Service Desk,2025-05-03,Open
+55,The printer driver is missing.,Printer,Medium,Desktop Support,2025-02-18,In Progress
+56,I have a question about company IT tools since this morning.,Other,Low,Service Desk,2025-07-30,Closed
+57,I need general support from the IT department during working hours.,Other,Low,Service Desk,2025-05-23,Open
+58,There may be unauthorized access to my account during working hours.,Security,Critical,Security Team,2025-07-05,In Progress
+59,The printer queue is stuck and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-11-15,Open
+60,I cannot install the latest software update for several users.,Software,High,Application Support,2025-01-27,In Progress
+61,The scanner function is not working for several users.,Printer,High,Desktop Support,2025-01-20,In Progress
+62,The scanner function is not working after restarting the device.,Printer,High,Desktop Support,2025-04-19,In Progress
+63,The docking station is not charging my laptop when working remotely.,Hardware,Medium,Desktop Support,2025-02-15,In Progress
+64,There may be unauthorized access to my account for several users.,Security,Critical,Security Team,2025-08-08,Open
+65,The printer shows a paper jam error after restarting the device.,Printer,Medium,Desktop Support,2025-10-10,Open
+66,A user clicked on a phishing link after restarting the device.,Security,Critical,Security Team,2025-10-31,Closed
+67,The laptop battery drains very quickly and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-04-25,Closed
+68,Internet connection is very slow in the meeting room since this morning.,Network,Medium,Network Team,2025-12-23,Closed
+69,A file may have been infected with malware during working hours.,Security,Critical,Security Team,2025-08-17,In Progress
+70,I am not sure which system is causing the issue after restarting the device.,Other,Low,Service Desk,2025-02-17,Open
+71,I cannot authenticate with my company credentials during working hours.,Access / Accounts,Medium,Service Desk,2025-12-21,Open
+72,OneDrive files are not syncing correctly since this morning.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-07-26,Closed
+73,There is an unusual login alert on my account after restarting the device.,Security,High,Security Team,2025-12-02,In Progress
+74,The scanner function is not working while connected to the company network.,Printer,High,Desktop Support,2025-07-24,In Progress
+75,A user clicked on a phishing link since this morning.,Security,Critical,Security Team,2025-11-09,Closed
+76,The printer driver is missing after restarting the device.,Printer,Medium,Desktop Support,2025-05-09,Open
+77,I cannot connect to the office WiFi and it affects my daily work.,Network,Medium,Network Team,2025-02-10,In Progress
+78,Internet connection is very slow in the meeting room at the office.,Network,Medium,Network Team,2025-09-15,Open
+79,The ERP system does not load correctly at the office.,Software,Medium,Application Support,2025-05-20,Open
+80,I received a suspicious email asking for my password.,Security,Critical,Security Team,2025-02-20,Open
+81,The VPN connection fails after login after the latest update.,Network,High,Network Team,2025-02-19,Closed
+82,Print jobs remain pending at the office.,Printer,Medium,Desktop Support,2025-07-09,Open
+83,I have a technical question about my workstation.,Other,Low,Service Desk,2025-03-29,Closed
+84,My user permissions are missing after role change while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-08-08,Closed
+85,Several users cannot access the internal portal since this morning.,Network,High,Network Team,2025-05-28,Open
+86,My account is locked after multiple login attempts during working hours.,Access / Accounts,Medium,Service Desk,2025-10-17,Closed
+87,I need assistance with an unclear technical issue and it affects my daily work.,Other,Medium,Service Desk,2025-08-10,In Progress
+88,I need a password reset for my account after the latest update.,Access / Accounts,Medium,Service Desk,2025-08-24,In Progress
+89,I cannot access SharePoint documents on my laptop.,Email / Microsoft 365,High,Microsoft 365 Team,2025-09-05,Closed
+90,The printer queue is stuck at the office.,Printer,Medium,Desktop Support,2025-06-21,In Progress
+91,The VPN connection fails after login at the office.,Network,High,Network Team,2025-03-01,In Progress
+92,There may be unauthorized access to my account while connected to the company network.,Security,Critical,Security Team,2025-05-09,In Progress
+93,I cannot install the latest software update on my laptop.,Software,Medium,Application Support,2025-03-19,Open
+94,The internet connection drops during video calls at the office.,Network,Medium,Network Team,2025-07-16,Open
+95,A file may have been infected with malware after restarting the device.,Security,Critical,Security Team,2025-10-30,In Progress
+96,Possible malware warning appeared on my workstation while connected to the company network.,Security,Critical,Security Team,2025-06-19,Closed
+97,I need guidance on using an internal system and I need assistance as soon as possible.,Other,High,Service Desk,2025-10-25,Open
+98,The VPN connection fails after login after restarting the device.,Network,High,Network Team,2025-04-20,Closed
+99,The VPN disconnects every few minutes during working hours.,Network,High,Network Team,2025-03-09,Open
+100,Teams meetings do not appear in my calendar during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-01,Closed
+101,The reporting tool crashes when exporting files.,Software,Medium,Application Support,2025-10-19,Closed
+102,I need a password reset for my account after restarting the device.,Access / Accounts,Medium,Service Desk,2025-05-26,Open
+103,The desktop computer does not power on at the office.,Hardware,Medium,Desktop Support,2025-12-13,Closed
+104,My user permissions are missing after role change for several users.,Access / Accounts,High,Service Desk,2025-10-17,Open
+105,Outlook search does not return results after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-05,Open
+106,The VPN connection fails after login and it affects my daily work.,Network,High,Network Team,2025-06-22,In Progress
+107,The laptop battery drains very quickly at the office.,Hardware,Medium,Desktop Support,2025-02-16,In Progress
+108,The accounting software closes unexpectedly after restarting the device.,Software,Medium,Application Support,2025-12-27,Open
+109,The office printer does not respond after the latest update.,Printer,Medium,Desktop Support,2025-01-10,In Progress
+110,Internet connection is very slow in the meeting room and I need assistance as soon as possible.,Network,High,Network Team,2025-01-06,Closed
+111,Outlook crashes when opening emails when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-01-02,In Progress
+112,I cannot access SharePoint documents when working remotely.,Email / Microsoft 365,High,Microsoft 365 Team,2025-01-15,In Progress
+113,The issue does not fit any standard category during working hours.,Other,Medium,Service Desk,2025-01-03,In Progress
+114,I need access to a business application and I need assistance as soon as possible.,Access / Accounts,High,Service Desk,2025-10-02,Closed
+115,Network drives are not reachable when working remotely.,Network,High,Network Team,2025-04-19,Closed
+116,I need help with a general IT request.,Other,Low,Service Desk,2025-03-28,In Progress
+117,Teams meetings do not appear in my calendar at the office.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-08-15,Open
+118,I cannot connect to the office WiFi since this morning.,Network,Medium,Network Team,2025-09-15,Closed
+119,The shared mailbox is not visible in Outlook and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-06-17,Closed
+120,My account is locked after multiple login attempts during working hours.,Access / Accounts,Medium,Service Desk,2025-08-13,Closed
+121,Internet connection is very slow in the meeting room and it affects my daily work.,Network,Medium,Network Team,2025-09-17,Open
+122,The printer shows a paper jam error and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-07-15,In Progress
+123,I need access to a business application.,Access / Accounts,Medium,Service Desk,2025-09-28,Closed
+124,My account is locked after multiple login attempts and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-05-21,Open
+125,The laptop battery drains very quickly and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-06-09,Closed
+126,Microsoft Teams does not sync my calendar after restarting the device.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-06-26,In Progress
+127,The CRM application freezes when I open customer records for several users.,Software,High,Application Support,2025-01-02,Open
+128,The accounting software closes unexpectedly for several users.,Software,High,Application Support,2025-12-01,Open
+129,The laptop fan is very loud.,Hardware,Medium,Desktop Support,2025-09-22,In Progress
+130,I am not sure which system is causing the issue at the office.,Other,Low,Service Desk,2025-03-21,Open
+131,I need help with a general IT request on my laptop.,Other,Low,Service Desk,2025-10-23,Open
+132,Outlook crashes when opening emails for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-04-21,In Progress
+133,The network printer is offline and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-07-31,Closed
+134,The desktop computer does not power on at the office.,Hardware,Medium,Desktop Support,2025-10-09,Open
+135,I am not sure which system is causing the issue at the office.,Other,Low,Service Desk,2025-03-09,Open
+136,I need help with a general IT request and I need assistance as soon as possible.,Other,High,Service Desk,2025-07-05,Open
+137,I need advice about a technical problem on my laptop.,Other,Low,Service Desk,2025-07-02,Closed
+138,Outlook search does not return results since this morning.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-09-06,Open
+139,I need a password reset for my account.,Access / Accounts,Medium,Service Desk,2025-07-16,In Progress
+140,The second monitor shows no signal.,Hardware,Medium,Desktop Support,2025-10-25,In Progress
+141,I cannot log in to the company portal for several users.,Access / Accounts,High,Service Desk,2025-03-20,In Progress
+142,The Ethernet connection is not working on my desk after the latest update.,Network,High,Network Team,2025-02-27,Open
+143,The desktop computer does not power on since this morning.,Hardware,Medium,Desktop Support,2025-02-24,In Progress
+144,The printer driver is missing during working hours.,Printer,Medium,Desktop Support,2025-06-17,Closed
+145,The laptop battery drains very quickly for several users.,Hardware,High,Desktop Support,2025-05-16,In Progress
+146,There is an unspecified problem with my setup for several users.,Other,High,Service Desk,2025-08-22,Closed
+147,I cannot log in to the company portal and it affects my daily work.,Access / Accounts,High,Service Desk,2025-02-10,In Progress
+148,Scanned documents are not being sent by email on my laptop.,Printer,Medium,Desktop Support,2025-04-13,In Progress
+149,The reporting tool crashes when exporting files during working hours.,Software,Medium,Application Support,2025-05-29,Closed
+150,Possible malware warning appeared on my workstation when working remotely.,Security,Critical,Security Team,2025-06-16,Open
+151,The desktop computer does not power on.,Hardware,Medium,Desktop Support,2025-06-11,Open
+152,I cannot send emails outside the company after restarting the device.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-12-11,In Progress
+153,I need advice about a technical problem since this morning.,Other,Low,Service Desk,2025-12-19,Closed
+154,Network drives are not reachable.,Network,High,Network Team,2025-11-28,In Progress
+155,There may be unauthorized access to my account after restarting the device.,Security,Critical,Security Team,2025-07-28,Open
+156,My laptop screen is flickering during working hours.,Hardware,Medium,Desktop Support,2025-05-02,Closed
+157,The monitor is not detected after connecting the HDMI cable while connected to the company network.,Hardware,Medium,Desktop Support,2025-09-23,Open
+158,The desktop computer does not power on and it affects my daily work.,Hardware,Medium,Desktop Support,2025-01-31,Closed
+159,The desktop computer does not power on for several users.,Hardware,High,Desktop Support,2025-04-02,In Progress
+160,The scanner function is not working at the office.,Printer,High,Desktop Support,2025-10-05,Open
+161,I cannot access internal network drives when working remotely.,Network,High,Network Team,2025-11-21,In Progress
+162,The external mouse is not working on my laptop.,Hardware,High,Desktop Support,2025-07-19,Open
+163,The system reported a possible security incident for several users.,Security,Critical,Security Team,2025-06-03,Closed
+164,The printer prints blank pages on my laptop.,Printer,Medium,Desktop Support,2025-02-21,In Progress
+165,There is an unusual login alert on my account on my laptop.,Security,High,Security Team,2025-03-06,Open
+166,The shared mailbox is not visible in Outlook while connected to the company network.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-04-26,Closed
+167,Email messages are stuck in the outbox and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-11-04,In Progress
+168,The application is not responding after login when working remotely.,Software,Medium,Application Support,2025-06-09,Open
+169,My user permissions are missing after role change while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-06-07,Open
+170,The printer driver is missing during working hours.,Printer,Medium,Desktop Support,2025-06-23,In Progress
+171,The Ethernet connection is not working on my desk at the office.,Network,High,Network Team,2025-12-13,Open
+172,The printer shows a paper jam error since this morning.,Printer,Medium,Desktop Support,2025-07-02,Open
+173,My account is locked after multiple login attempts on my laptop.,Access / Accounts,Medium,Service Desk,2025-12-30,Open
+174,The ERP system does not load correctly at the office.,Software,Medium,Application Support,2025-02-12,In Progress
+175,The printer queue is stuck for several users.,Printer,High,Desktop Support,2025-09-10,Open
+176,A user clicked on a phishing link when working remotely.,Security,Critical,Security Team,2025-11-28,Open
+177,Possible malware warning appeared on my workstation for several users.,Security,Critical,Security Team,2025-11-13,In Progress
+178,The laptop battery drains very quickly while connected to the company network.,Hardware,Medium,Desktop Support,2025-09-10,In Progress
+179,Outlook crashes when opening emails after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-02-04,Closed
+180,Email messages are stuck in the outbox.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-05-22,Open
+181,My laptop screen is flickering while connected to the company network.,Hardware,Medium,Desktop Support,2025-05-17,In Progress
+182,The laptop battery drains very quickly for several users.,Hardware,High,Desktop Support,2025-01-31,In Progress
+183,There is an unusual login alert on my account and it affects my daily work.,Security,High,Security Team,2025-09-21,In Progress
+184,Possible malware warning appeared on my workstation and I need assistance as soon as possible.,Security,Critical,Security Team,2025-02-11,In Progress
+185,I cannot log in to the company portal and I need assistance as soon as possible.,Access / Accounts,High,Service Desk,2025-04-21,In Progress
+186,Possible malware warning appeared on my workstation after restarting the device.,Security,Critical,Security Team,2025-07-24,In Progress
+187,The scanner function is not working and it affects my daily work.,Printer,High,Desktop Support,2025-04-01,In Progress
+188,The VPN disconnects every few minutes and it affects my daily work.,Network,High,Network Team,2025-10-29,In Progress
+189,I need assistance with an unclear technical issue during working hours.,Other,Medium,Service Desk,2025-01-09,In Progress
+190,Teams meetings do not appear in my calendar after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-09-21,Open
+191,I need help with a general IT request and I need assistance as soon as possible.,Other,High,Service Desk,2025-01-01,Closed
+192,The issue does not fit any standard category while connected to the company network.,Other,Medium,Service Desk,2025-12-09,Closed
+193,I need guidance on using an internal system at the office.,Other,Low,Service Desk,2025-04-30,Open
+194,Internet connection is very slow in the meeting room while connected to the company network.,Network,Medium,Network Team,2025-10-22,In Progress
+195,The VPN connection fails after login and it affects my daily work.,Network,High,Network Team,2025-08-15,In Progress
+196,I have a question about company IT tools at the office.,Other,Low,Service Desk,2025-04-26,Closed
+197,I cannot access SharePoint documents on my laptop.,Email / Microsoft 365,High,Microsoft 365 Team,2025-12-19,Open
+198,Teams meetings do not appear in my calendar and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-03-05,Open
+199,The software license activation fails after restarting the device.,Software,Medium,Application Support,2025-10-06,Open
+200,The ERP system does not load correctly.,Software,Medium,Application Support,2025-07-11,Closed
+201,The corporate wireless network is unavailable.,Network,Medium,Network Team,2025-02-02,In Progress
+202,The second monitor shows no signal while connected to the company network.,Hardware,Medium,Desktop Support,2025-11-20,In Progress
+203,I cannot authenticate with my company credentials while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-08-01,In Progress
+204,The ERP system does not load correctly after restarting the device.,Software,Medium,Application Support,2025-05-01,Open
+205,The system reported a possible security incident while connected to the company network.,Security,Critical,Security Team,2025-09-10,In Progress
+206,I am not sure which system is causing the issue for several users.,Other,High,Service Desk,2025-09-21,In Progress
+207,Outlook crashes when opening emails for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-03-08,Closed
+208,I cannot send emails outside the company while connected to the company network.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-12-13,Open
+209,I need help with a general IT request for several users.,Other,High,Service Desk,2025-04-24,Open
+210,The external mouse is not working after restarting the device.,Hardware,High,Desktop Support,2025-07-14,Closed
+211,Print jobs remain pending while connected to the company network.,Printer,Medium,Desktop Support,2025-12-04,In Progress
+212,The software license activation fails and I need assistance as soon as possible.,Software,High,Application Support,2025-05-26,Open
+213,I need general support from the IT department when working remotely.,Other,Low,Service Desk,2025-09-02,Closed
+214,The workstation shuts down without warning.,Hardware,Medium,Desktop Support,2025-05-06,Closed
+215,The scanner function is not working since this morning.,Printer,High,Desktop Support,2025-02-02,In Progress
+216,Network drives are not reachable and it affects my daily work.,Network,High,Network Team,2025-10-20,In Progress
+217,The Ethernet connection is not working on my desk.,Network,High,Network Team,2025-11-05,In Progress
+218,My user permissions are missing after role change for several users.,Access / Accounts,High,Service Desk,2025-01-09,Closed
+219,I am not sure which system is causing the issue and it affects my daily work.,Other,Low,Service Desk,2025-02-26,Closed
+220,The external mouse is not working after restarting the device.,Hardware,High,Desktop Support,2025-05-28,Open
+221,I received a suspicious email asking for my password after restarting the device.,Security,Critical,Security Team,2025-11-19,Open
+222,I cannot send emails outside the company after restarting the device.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-09-06,Open
+223,There may be unauthorized access to my account while connected to the company network.,Security,Critical,Security Team,2025-01-12,Open
+224,Network drives are not reachable since this morning.,Network,High,Network Team,2025-06-01,Closed
+225,I need advice about a technical problem after the latest update.,Other,Low,Service Desk,2025-05-12,In Progress
+226,I cannot access internal network drives after the latest update.,Network,High,Network Team,2025-10-13,Closed
+227,I received a suspicious email asking for my password and I need assistance as soon as possible.,Security,Critical,Security Team,2025-02-02,Open
+228,I need help with a general IT request during working hours.,Other,Low,Service Desk,2025-07-01,Open
+229,Internet connection is very slow in the meeting room during working hours.,Network,Medium,Network Team,2025-02-23,Closed
+230,I cannot connect to the office WiFi and I need assistance as soon as possible.,Network,High,Network Team,2025-09-14,Open
+231,I cannot send emails outside the company.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-09-27,Open
+232,Email messages are stuck in the outbox when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-09,Open
+233,The network printer is offline during working hours.,Printer,High,Desktop Support,2025-09-20,Open
+234,My MFA code is not accepted and I need assistance as soon as possible.,Access / Accounts,High,Service Desk,2025-07-11,Open
+235,I received a suspicious email asking for my password for several users.,Security,Critical,Security Team,2025-04-30,Closed
+236,I cannot access the HR system.,Access / Accounts,High,Service Desk,2025-10-25,Open
+237,The shared mailbox is not visible in Outlook since this morning.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-02-21,Closed
+238,I cannot connect to the office WiFi since this morning.,Network,Medium,Network Team,2025-11-12,Closed
+239,The office printer does not respond since this morning.,Printer,Medium,Desktop Support,2025-12-14,Open
+240,The printer queue is stuck after the latest update.,Printer,Medium,Desktop Support,2025-06-11,In Progress
+241,Network drives are not reachable since this morning.,Network,High,Network Team,2025-06-15,Open
+242,The laptop fan is very loud after restarting the device.,Hardware,Medium,Desktop Support,2025-04-27,Closed
+243,There is an unusual login alert on my account and I need assistance as soon as possible.,Security,High,Security Team,2025-07-15,Closed
+244,OneDrive shows sync errors and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-05-04,Open
+245,The system reported a possible security incident at the office.,Security,Critical,Security Team,2025-01-14,Open
+246,The reporting tool crashes when exporting files and I need assistance as soon as possible.,Software,High,Application Support,2025-07-12,Closed
+247,The internet connection drops during video calls since this morning.,Network,Medium,Network Team,2025-01-28,Closed
+248,I need advice about a technical problem on my laptop.,Other,Low,Service Desk,2025-04-25,Closed
+249,I cannot log in to the company portal at the office.,Access / Accounts,High,Service Desk,2025-10-04,In Progress
+250,Email messages are stuck in the outbox during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-03-15,Closed
+251,The workstation shuts down without warning when working remotely.,Hardware,Medium,Desktop Support,2025-03-24,Closed
+252,A user clicked on a phishing link during working hours.,Security,Critical,Security Team,2025-09-15,Open
+253,My account permissions are incorrect after the latest update.,Access / Accounts,Medium,Service Desk,2025-12-11,Closed
+254,I cannot send emails outside the company while connected to the company network.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-10-12,Open
+255,I need a password reset for my account after the latest update.,Access / Accounts,Medium,Service Desk,2025-06-26,Open
+256,Possible malware warning appeared on my workstation since this morning.,Security,Critical,Security Team,2025-10-12,In Progress
+257,The application shows an unknown error on startup when working remotely.,Software,Medium,Application Support,2025-10-22,Closed
+258,I cannot install the latest software update while connected to the company network.,Software,Medium,Application Support,2025-07-20,In Progress
+259,I received a suspicious attachment from an unknown sender after the latest update.,Security,Critical,Security Team,2025-06-08,Closed
+260,The laptop fan is very loud during working hours.,Hardware,Medium,Desktop Support,2025-12-12,In Progress
+261,OneDrive files are not syncing correctly during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-05-21,Open
+262,I cannot authenticate with my company credentials since this morning.,Access / Accounts,Medium,Service Desk,2025-11-12,In Progress
+263,The laptop fan is very loud and it affects my daily work.,Hardware,Medium,Desktop Support,2025-08-13,Open
+264,A user clicked on a phishing link and it affects my daily work.,Security,Critical,Security Team,2025-10-18,In Progress
+265,Internet connection is very slow in the meeting room after the latest update.,Network,Medium,Network Team,2025-01-05,Open
+266,The workstation shuts down without warning for several users.,Hardware,High,Desktop Support,2025-12-26,Closed
+267,I need assistance with an unclear technical issue for several users.,Other,High,Service Desk,2025-03-04,Open
+268,I need guidance on using an internal system on my laptop.,Other,Low,Service Desk,2025-04-18,In Progress
+269,Outlook search does not return results and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-08-06,In Progress
+270,The ERP system does not load correctly and it affects my daily work.,Software,Medium,Application Support,2025-02-28,In Progress
+271,I cannot connect to the office WiFi on my laptop.,Network,Medium,Network Team,2025-04-20,Closed
+272,Possible malware warning appeared on my workstation and it affects my daily work.,Security,Critical,Security Team,2025-06-29,In Progress
+273,I have a question about company IT tools since this morning.,Other,Low,Service Desk,2025-03-27,Closed
+274,My user permissions are missing after role change and I need assistance as soon as possible.,Access / Accounts,High,Service Desk,2025-07-28,Closed
+275,Outlook search does not return results on my laptop.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-02-03,Closed
+276,I need a password reset for my account.,Access / Accounts,Medium,Service Desk,2025-09-11,In Progress
+277,A business application is running very slowly after restarting the device.,Software,Medium,Application Support,2025-09-06,In Progress
+278,Network drives are not reachable for several users.,Network,High,Network Team,2025-05-11,In Progress
+279,OneDrive files are not syncing correctly during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-08-12,In Progress
+280,My keyboard stops responding randomly after the latest update.,Hardware,Medium,Desktop Support,2025-07-28,In Progress
+281,The issue does not fit any standard category at the office.,Other,Medium,Service Desk,2025-02-21,In Progress
+282,I received a suspicious email asking for my password since this morning.,Security,Critical,Security Team,2025-09-11,Closed
+283,I have a technical question about my workstation at the office.,Other,Low,Service Desk,2025-04-14,Closed
+284,I have a technical question about my workstation and I need assistance as soon as possible.,Other,High,Service Desk,2025-12-09,Open
+285,I need assistance with an unclear technical issue and it affects my daily work.,Other,Medium,Service Desk,2025-05-11,Open
+286,The network printer is offline while connected to the company network.,Printer,High,Desktop Support,2025-02-25,Closed
+287,The shared mailbox is not visible in Outlook after restarting the device.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-08-09,Closed
+288,I need assistance with an unclear technical issue when working remotely.,Other,Medium,Service Desk,2025-03-15,In Progress
+289,I need advice about a technical problem when working remotely.,Other,Low,Service Desk,2025-08-06,Closed
+290,Print jobs remain pending when working remotely.,Printer,Medium,Desktop Support,2025-11-01,Open
+291,The shared mailbox is not visible in Outlook when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-06-19,In Progress
+292,I need guidance on using an internal system when working remotely.,Other,Low,Service Desk,2025-02-24,Open
+293,I need access to a shared folder after restarting the device.,Access / Accounts,Medium,Service Desk,2025-05-03,Open
+294,I need access to a business application for several users.,Access / Accounts,High,Service Desk,2025-05-23,Open
+295,The shared mailbox is not visible in Outlook and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-10-05,Closed
+296,I need help with a general IT request after the latest update.,Other,Low,Service Desk,2025-04-04,Open
+297,My account is locked after multiple login attempts at the office.,Access / Accounts,Medium,Service Desk,2025-11-23,Closed
+298,The printer driver is missing at the office.,Printer,Medium,Desktop Support,2025-02-08,In Progress
+299,OneDrive shows sync errors for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-10-24,Closed
+300,The internet connection drops during video calls after restarting the device.,Network,Medium,Network Team,2025-05-12,Open
+301,The network printer is offline after the latest update.,Printer,High,Desktop Support,2025-02-22,Open
+302,The workstation shuts down without warning after restarting the device.,Hardware,Medium,Desktop Support,2025-05-27,Closed
+303,The second monitor shows no signal and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-05-29,Closed
+304,The office printer does not respond.,Printer,Medium,Desktop Support,2025-12-05,Open
+305,A user clicked on a phishing link for several users.,Security,Critical,Security Team,2025-12-19,Closed
+306,A business application is running very slowly and I need assistance as soon as possible.,Software,High,Application Support,2025-10-04,In Progress
+307,The network printer is offline for several users.,Printer,High,Desktop Support,2025-10-03,Closed
+308,There is an unspecified problem with my setup for several users.,Other,High,Service Desk,2025-11-23,Open
+309,Print jobs remain pending on my laptop.,Printer,Medium,Desktop Support,2025-02-09,Closed
+310,I cannot print PDF documents.,Printer,Medium,Desktop Support,2025-09-13,Open
+311,A business application is running very slowly and it affects my daily work.,Software,Medium,Application Support,2025-03-19,Open
+312,I cannot connect to the office WiFi during working hours.,Network,Medium,Network Team,2025-12-04,In Progress
+313,The ERP system does not load correctly at the office.,Software,Medium,Application Support,2025-06-22,Closed
+314,There is an unspecified problem with my setup when working remotely.,Other,Medium,Service Desk,2025-12-23,Open
+315,I need access to a business application since this morning.,Access / Accounts,Medium,Service Desk,2025-10-09,Closed
+316,The ERP system does not load correctly after the latest update.,Software,Medium,Application Support,2025-07-24,Closed
+317,My user permissions are missing after role change after restarting the device.,Access / Accounts,Medium,Service Desk,2025-03-31,Open
+318,My account is locked after multiple login attempts after restarting the device.,Access / Accounts,Medium,Service Desk,2025-08-04,Open
+319,The application shows an unknown error on startup since this morning.,Software,Medium,Application Support,2025-09-01,Closed
+320,OneDrive files are not syncing correctly and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-07-19,In Progress
+321,My laptop screen is flickering after the latest update.,Hardware,Medium,Desktop Support,2025-04-25,Closed
+322,I cannot access internal network drives at the office.,Network,High,Network Team,2025-11-14,Closed
+323,The ERP system does not load correctly.,Software,Medium,Application Support,2025-11-23,Open
+324,The corporate wireless network is unavailable for several users.,Network,High,Network Team,2025-10-06,In Progress
+325,I received a suspicious email asking for my password on my laptop.,Security,Critical,Security Team,2025-04-03,Open
+326,The docking station is not charging my laptop after the latest update.,Hardware,Medium,Desktop Support,2025-12-28,In Progress
+327,My laptop screen is flickering for several users.,Hardware,High,Desktop Support,2025-07-03,In Progress
+328,I have a question about company IT tools after the latest update.,Other,Low,Service Desk,2025-11-19,Closed
+329,I have a question about company IT tools and I need assistance as soon as possible.,Other,High,Service Desk,2025-11-11,Open
+330,The monitor is not detected after connecting the HDMI cable while connected to the company network.,Hardware,Medium,Desktop Support,2025-02-01,Open
+331,I need a password reset for my account and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-10-10,In Progress
+332,I need general support from the IT department during working hours.,Other,Low,Service Desk,2025-04-24,Open
+333,Email messages are stuck in the outbox on my laptop.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-06-14,Closed
+334,The VPN connection fails after login after restarting the device.,Network,High,Network Team,2025-10-25,In Progress
+335,The application is not responding after login after restarting the device.,Software,Medium,Application Support,2025-03-02,Open
+336,I received a suspicious attachment from an unknown sender while connected to the company network.,Security,Critical,Security Team,2025-05-13,In Progress
+337,I received a suspicious email asking for my password after the latest update.,Security,Critical,Security Team,2025-02-23,Closed
+338,Possible malware warning appeared on my workstation for several users.,Security,Critical,Security Team,2025-04-29,Open
+339,I need access to a shared folder since this morning.,Access / Accounts,Medium,Service Desk,2025-10-24,Closed
+340,A business application is running very slowly while connected to the company network.,Software,Medium,Application Support,2025-12-18,In Progress
+341,The scanner function is not working.,Printer,High,Desktop Support,2025-02-03,Open
+342,The VPN connection fails after login when working remotely.,Network,High,Network Team,2025-10-15,In Progress
+343,My account is locked after multiple login attempts since this morning.,Access / Accounts,Medium,Service Desk,2025-02-05,In Progress
+344,OneDrive shows sync errors.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-06-17,In Progress
+345,Possible malware warning appeared on my workstation while connected to the company network.,Security,Critical,Security Team,2025-07-28,Closed
+346,I need guidance on using an internal system after restarting the device.,Other,Low,Service Desk,2025-08-24,In Progress
+347,I cannot log in to the company portal since this morning.,Access / Accounts,High,Service Desk,2025-03-01,Closed
+348,The scanner function is not working after the latest update.,Printer,High,Desktop Support,2025-04-11,Open
+349,The printer prints blank pages and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-07-08,In Progress
+350,OneDrive shows sync errors for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-12-25,In Progress
+351,Email messages are stuck in the outbox.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-05-16,In Progress
+352,The software license activation fails.,Software,Medium,Application Support,2025-03-11,In Progress
+353,Outlook crashes when opening emails and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-08-21,In Progress
+354,The CRM application freezes when I open customer records at the office.,Software,Medium,Application Support,2025-08-06,Closed
+355,Scanned documents are not being sent by email since this morning.,Printer,Medium,Desktop Support,2025-03-04,In Progress
+356,The VPN connection fails after login when working remotely.,Network,High,Network Team,2025-08-03,Closed
+357,The corporate wireless network is unavailable at the office.,Network,Medium,Network Team,2025-03-07,Open
+358,The accounting software closes unexpectedly for several users.,Software,High,Application Support,2025-03-07,Open
+359,Possible malware warning appeared on my workstation and it affects my daily work.,Security,Critical,Security Team,2025-11-25,In Progress
+360,Internet connection is very slow in the meeting room while connected to the company network.,Network,Medium,Network Team,2025-11-25,Closed
+361,The external mouse is not working on my laptop.,Hardware,High,Desktop Support,2025-03-17,In Progress
+362,The shared mailbox is not visible in Outlook and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-05-24,In Progress
+363,The printer shows a paper jam error for several users.,Printer,High,Desktop Support,2025-07-20,Open
+364,Teams meetings do not appear in my calendar and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-03-26,Closed
+365,The desktop computer does not power on during working hours.,Hardware,Medium,Desktop Support,2025-03-29,Open
+366,The second monitor shows no signal at the office.,Hardware,Medium,Desktop Support,2025-03-26,Open
+367,Network drives are not reachable since this morning.,Network,High,Network Team,2025-09-21,Closed
+368,I have a technical question about my workstation since this morning.,Other,Low,Service Desk,2025-04-14,Closed
+369,The printer driver is missing when working remotely.,Printer,Medium,Desktop Support,2025-04-30,Closed
+370,The monitor is not detected after connecting the HDMI cable and it affects my daily work.,Hardware,Medium,Desktop Support,2025-05-24,In Progress
+371,I am not sure which system is causing the issue for several users.,Other,High,Service Desk,2025-02-26,In Progress
+372,I need guidance on using an internal system at the office.,Other,Low,Service Desk,2025-12-04,In Progress
+373,Several users cannot access the internal portal at the office.,Network,High,Network Team,2025-03-31,Closed
+374,My antivirus detected a threat on the computer at the office.,Security,Critical,Security Team,2025-07-22,In Progress
+375,The browser opened a suspicious website automatically on my laptop.,Security,Critical,Security Team,2025-06-05,Open
+376,The docking station is not charging my laptop and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-08-19,Open
+377,There is an unspecified problem with my setup on my laptop.,Other,Medium,Service Desk,2025-05-01,Open
+378,There is an unusual login alert on my account on my laptop.,Security,High,Security Team,2025-01-27,Open
+379,The application is not responding after login after the latest update.,Software,Medium,Application Support,2025-10-23,In Progress
+380,I have a question about company IT tools after restarting the device.,Other,Low,Service Desk,2025-12-06,Closed
+381,I need access to a business application on my laptop.,Access / Accounts,Medium,Service Desk,2025-05-06,In Progress
+382,There may be unauthorized access to my account when working remotely.,Security,Critical,Security Team,2025-10-18,In Progress
+383,My account is locked after multiple login attempts after restarting the device.,Access / Accounts,Medium,Service Desk,2025-08-09,In Progress
+384,OneDrive shows sync errors for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-05-05,In Progress
+385,OneDrive shows sync errors during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-07-23,Closed
+386,I need general support from the IT department for several users.,Other,High,Service Desk,2025-09-19,Open
+387,I need general support from the IT department and it affects my daily work.,Other,Low,Service Desk,2025-10-15,Open
+388,The reporting tool crashes when exporting files and I need assistance as soon as possible.,Software,High,Application Support,2025-04-25,In Progress
+389,The corporate wireless network is unavailable during working hours.,Network,Medium,Network Team,2025-11-11,Closed
+390,Internet connection is very slow in the meeting room when working remotely.,Network,Medium,Network Team,2025-07-29,Open
+391,I need assistance with an unclear technical issue after the latest update.,Other,Medium,Service Desk,2025-02-07,Closed
+392,Teams meetings do not appear in my calendar for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-05-23,Open
+393,I cannot send emails outside the company while connected to the company network.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-03-01,Closed
+394,The docking station is not charging my laptop after restarting the device.,Hardware,Medium,Desktop Support,2025-10-12,In Progress
+395,Print jobs remain pending when working remotely.,Printer,Medium,Desktop Support,2025-11-02,Closed
+396,The browser opened a suspicious website automatically for several users.,Security,Critical,Security Team,2025-03-03,Closed
+397,The latest update caused the program to stop working after restarting the device.,Software,Medium,Application Support,2025-05-04,Closed
+398,I cannot print PDF documents and it affects my daily work.,Printer,Medium,Desktop Support,2025-07-09,Closed
+399,The corporate wireless network is unavailable during working hours.,Network,Medium,Network Team,2025-06-29,Closed
+400,The application is not responding after login and I need assistance as soon as possible.,Software,High,Application Support,2025-08-08,In Progress
+401,I cannot send emails outside the company at the office.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-01-23,In Progress
+402,The monitor is not detected after connecting the HDMI cable at the office.,Hardware,Medium,Desktop Support,2025-08-19,Closed
+403,OneDrive shows sync errors.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-08-29,Closed
+404,I cannot connect to the office WiFi after the latest update.,Network,Medium,Network Team,2025-02-10,Open
+405,The office printer does not respond after the latest update.,Printer,Medium,Desktop Support,2025-12-27,Closed
+406,I cannot print PDF documents and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-12-11,Open
+407,The browser opened a suspicious website automatically after the latest update.,Security,Critical,Security Team,2025-06-08,In Progress
+408,I have a question about company IT tools at the office.,Other,Low,Service Desk,2025-04-07,In Progress
+409,I am not sure which system is causing the issue on my laptop.,Other,Low,Service Desk,2025-06-07,Closed
+410,I cannot access the HR system since this morning.,Access / Accounts,High,Service Desk,2025-12-11,Open
+411,The shared mailbox is not visible in Outlook.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-12-26,Open
+412,Microsoft Teams does not sync my calendar when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-24,Closed
+413,OneDrive shows sync errors for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-09-13,Open
+414,The laptop battery drains very quickly when working remotely.,Hardware,Medium,Desktop Support,2025-10-07,Open
+415,A business application is running very slowly since this morning.,Software,Medium,Application Support,2025-12-07,In Progress
+416,My MFA code is not accepted after the latest update.,Access / Accounts,Medium,Service Desk,2025-03-19,Open
+417,The laptop fan is very loud when working remotely.,Hardware,Medium,Desktop Support,2025-11-05,In Progress
+418,The monitor is not detected after connecting the HDMI cable at the office.,Hardware,Medium,Desktop Support,2025-02-22,Open
+419,The second monitor shows no signal during working hours.,Hardware,Medium,Desktop Support,2025-06-22,Closed
+420,The VPN disconnects every few minutes after restarting the device.,Network,High,Network Team,2025-12-12,In Progress
+421,A user clicked on a phishing link and it affects my daily work.,Security,Critical,Security Team,2025-11-20,Open
+422,I cannot print PDF documents.,Printer,Medium,Desktop Support,2025-01-13,In Progress
+423,The browser opened a suspicious website automatically while connected to the company network.,Security,Critical,Security Team,2025-10-15,In Progress
+424,The shared mailbox is not visible in Outlook during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-06-01,In Progress
+425,The laptop fan is very loud for several users.,Hardware,High,Desktop Support,2025-10-05,Open
+426,I received a suspicious attachment from an unknown sender while connected to the company network.,Security,Critical,Security Team,2025-06-07,Open
+427,The second monitor shows no signal and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-07-07,Closed
+428,I am not sure which system is causing the issue when working remotely.,Other,Low,Service Desk,2025-05-13,Open
+429,I cannot access internal network drives and I need assistance as soon as possible.,Network,High,Network Team,2025-09-13,Closed
+430,I need access to a shared folder after restarting the device.,Access / Accounts,Medium,Service Desk,2025-03-25,In Progress
+431,My keyboard stops responding randomly and it affects my daily work.,Hardware,Medium,Desktop Support,2025-02-16,In Progress
+432,The printer prints blank pages when working remotely.,Printer,Medium,Desktop Support,2025-12-19,In Progress
+433,I am not sure which system is causing the issue after restarting the device.,Other,Low,Service Desk,2025-12-14,In Progress
+434,I cannot print PDF documents when working remotely.,Printer,Medium,Desktop Support,2025-05-02,In Progress
+435,I cannot install the latest software update while connected to the company network.,Software,Medium,Application Support,2025-11-17,Open
+436,Print jobs remain pending on my laptop.,Printer,Medium,Desktop Support,2025-12-13,Open
+437,My antivirus detected a threat on the computer after restarting the device.,Security,Critical,Security Team,2025-08-31,Open
+438,The desktop computer does not power on for several users.,Hardware,High,Desktop Support,2025-03-28,Open
+439,Outlook search does not return results and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-05-28,Closed
+440,OneDrive files are not syncing correctly while connected to the company network.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-12-18,In Progress
+441,Possible malware warning appeared on my workstation after restarting the device.,Security,Critical,Security Team,2025-05-07,Open
+442,The network printer is offline since this morning.,Printer,High,Desktop Support,2025-04-05,Closed
+443,My account permissions are incorrect and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-04-05,Closed
+444,I need access to a shared folder while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-07-21,Open
+445,The docking station is not charging my laptop while connected to the company network.,Hardware,Medium,Desktop Support,2025-08-29,Closed
+446,A business application is running very slowly during working hours.,Software,Medium,Application Support,2025-11-13,In Progress
+447,Internet connection is very slow in the meeting room since this morning.,Network,Medium,Network Team,2025-08-18,Open
+448,The CRM application freezes when I open customer records after the latest update.,Software,Medium,Application Support,2025-04-04,In Progress
+449,Outlook crashes when opening emails after restarting the device.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-04-08,In Progress
+450,Outlook search does not return results.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-03-23,In Progress
+451,The second monitor shows no signal and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-12-07,Open
+452,I cannot connect to the office WiFi during working hours.,Network,Medium,Network Team,2025-02-28,Closed
+453,I need access to a shared folder during working hours.,Access / Accounts,Medium,Service Desk,2025-06-26,Open
+454,Scanned documents are not being sent by email and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-10-05,Closed
+455,The software license activation fails and it affects my daily work.,Software,Medium,Application Support,2025-09-19,Closed
+456,I have a technical question about my workstation when working remotely.,Other,Low,Service Desk,2025-07-28,In Progress
+457,I need access to a business application and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-06-06,Open
+458,The scanner function is not working on my laptop.,Printer,High,Desktop Support,2025-06-28,Closed
+459,Microsoft Teams does not sync my calendar on my laptop.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-02-01,Closed
+460,The software license activation fails.,Software,Medium,Application Support,2025-06-10,In Progress
+461,Network drives are not reachable when working remotely.,Network,High,Network Team,2025-07-15,Closed
+462,I cannot authenticate with my company credentials after restarting the device.,Access / Accounts,Medium,Service Desk,2025-04-03,Open
+463,The external mouse is not working when working remotely.,Hardware,High,Desktop Support,2025-06-10,In Progress
+464,I have a question about company IT tools.,Other,Low,Service Desk,2025-05-28,In Progress
+465,I have a technical question about my workstation since this morning.,Other,Low,Service Desk,2025-10-06,In Progress
+466,Outlook crashes when opening emails at the office.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-03-18,In Progress
+467,The laptop fan is very loud when working remotely.,Hardware,Medium,Desktop Support,2025-05-21,Closed
+468,I cannot authenticate with my company credentials on my laptop.,Access / Accounts,Medium,Service Desk,2025-11-22,In Progress
+469,The ERP system does not load correctly and I need assistance as soon as possible.,Software,High,Application Support,2025-05-29,Closed
+470,I have a technical question about my workstation at the office.,Other,Low,Service Desk,2025-12-06,Closed
+471,The workstation shuts down without warning.,Hardware,Medium,Desktop Support,2025-09-25,Closed
+472,OneDrive shows sync errors while connected to the company network.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-06-01,In Progress
+473,The CRM application freezes when I open customer records during working hours.,Software,Medium,Application Support,2025-12-02,In Progress
+474,Scanned documents are not being sent by email after restarting the device.,Printer,Medium,Desktop Support,2025-10-30,Closed
+475,I need general support from the IT department at the office.,Other,Low,Service Desk,2025-10-06,Open
+476,Email messages are stuck in the outbox after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-02,Closed
+477,I need general support from the IT department when working remotely.,Other,Low,Service Desk,2025-02-19,Open
+478,I have a question about company IT tools on my laptop.,Other,Low,Service Desk,2025-09-30,Closed
+479,I cannot print PDF documents during working hours.,Printer,Medium,Desktop Support,2025-04-07,Closed
+480,The CRM application freezes when I open customer records and it affects my daily work.,Software,Medium,Application Support,2025-02-10,Open
+481,I cannot access internal network drives at the office.,Network,High,Network Team,2025-11-01,Open
+482,I need access to a business application after the latest update.,Access / Accounts,Medium,Service Desk,2025-04-20,Open
+483,My account permissions are incorrect since this morning.,Access / Accounts,Medium,Service Desk,2025-05-29,In Progress
+484,My account permissions are incorrect for several users.,Access / Accounts,High,Service Desk,2025-04-06,Closed
+485,The network printer is offline while connected to the company network.,Printer,High,Desktop Support,2025-09-01,Open
+486,The system reported a possible security incident during working hours.,Security,Critical,Security Team,2025-12-19,Open
+487,I need access to a shared folder and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-05-22,In Progress
+488,Outlook search does not return results at the office.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-09-23,In Progress
+489,I am not sure which system is causing the issue since this morning.,Other,Low,Service Desk,2025-04-27,In Progress
+490,The Ethernet connection is not working on my desk at the office.,Network,High,Network Team,2025-06-01,In Progress
+491,I have a question about company IT tools and I need assistance as soon as possible.,Other,High,Service Desk,2025-10-16,In Progress
+492,Outlook search does not return results when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-07-11,Open
+493,I received a suspicious email asking for my password on my laptop.,Security,Critical,Security Team,2025-03-01,In Progress
+494,A file may have been infected with malware.,Security,Critical,Security Team,2025-02-18,Closed
+495,My account permissions are incorrect.,Access / Accounts,Medium,Service Desk,2025-08-17,Closed
+496,The application is not responding after login when working remotely.,Software,Medium,Application Support,2025-06-14,Open
+497,There may be unauthorized access to my account after the latest update.,Security,Critical,Security Team,2025-08-28,Open
+498,Print jobs remain pending and it affects my daily work.,Printer,Medium,Desktop Support,2025-06-08,In Progress
+499,Outlook search does not return results after restarting the device.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-20,In Progress
+500,The printer prints blank pages and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-08-20,In Progress
+501,Network drives are not reachable and I need assistance as soon as possible.,Network,High,Network Team,2025-06-11,Closed
+502,The CRM application freezes when I open customer records for several users.,Software,High,Application Support,2025-08-11,In Progress
+503,I have a technical question about my workstation after restarting the device.,Other,Low,Service Desk,2025-07-17,In Progress
+504,OneDrive files are not syncing correctly at the office.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-03-31,Closed
+505,My account permissions are incorrect after the latest update.,Access / Accounts,Medium,Service Desk,2025-05-08,Open
+506,Several users cannot access the internal portal for several users.,Network,High,Network Team,2025-03-10,In Progress
+507,Network drives are not reachable when working remotely.,Network,High,Network Team,2025-01-23,In Progress
+508,I cannot connect to the office WiFi at the office.,Network,Medium,Network Team,2025-06-30,In Progress
+509,A business application is running very slowly since this morning.,Software,Medium,Application Support,2025-03-15,In Progress
+510,I have a technical question about my workstation after the latest update.,Other,Low,Service Desk,2025-01-21,In Progress
+511,The docking station is not charging my laptop after restarting the device.,Hardware,Medium,Desktop Support,2025-06-30,In Progress
+512,The Ethernet connection is not working on my desk at the office.,Network,High,Network Team,2025-07-18,Closed
+513,The Ethernet connection is not working on my desk when working remotely.,Network,High,Network Team,2025-11-09,In Progress
+514,Email messages are stuck in the outbox.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-07-14,In Progress
+515,The second monitor shows no signal after the latest update.,Hardware,Medium,Desktop Support,2025-06-22,Open
+516,The printer driver is missing when working remotely.,Printer,Medium,Desktop Support,2025-03-02,In Progress
+517,The laptop battery drains very quickly after restarting the device.,Hardware,Medium,Desktop Support,2025-03-21,In Progress
+518,Possible malware warning appeared on my workstation when working remotely.,Security,Critical,Security Team,2025-06-03,Closed
+519,I received a suspicious email asking for my password after restarting the device.,Security,Critical,Security Team,2025-04-30,In Progress
+520,The shared mailbox is not visible in Outlook and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-08-20,Closed
+521,I cannot log in to the company portal and I need assistance as soon as possible.,Access / Accounts,High,Service Desk,2025-09-16,Closed
+522,There may be unauthorized access to my account during working hours.,Security,Critical,Security Team,2025-08-11,Closed
+523,I cannot print PDF documents for several users.,Printer,High,Desktop Support,2025-10-26,Closed
+524,I need access to a business application since this morning.,Access / Accounts,Medium,Service Desk,2025-01-26,Closed
+525,The laptop fan is very loud on my laptop.,Hardware,Medium,Desktop Support,2025-01-25,Open
+526,Possible malware warning appeared on my workstation at the office.,Security,Critical,Security Team,2025-05-28,In Progress
+527,The Ethernet connection is not working on my desk on my laptop.,Network,High,Network Team,2025-04-24,In Progress
+528,Microsoft Teams does not sync my calendar after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-01-10,Closed
+529,I cannot access the HR system and it affects my daily work.,Access / Accounts,High,Service Desk,2025-07-17,In Progress
+530,There may be unauthorized access to my account after the latest update.,Security,Critical,Security Team,2025-06-26,Open
+531,My user permissions are missing after role change after restarting the device.,Access / Accounts,Medium,Service Desk,2025-08-13,In Progress
+532,My account is locked after multiple login attempts while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-03-30,Closed
+533,The VPN connection fails after login and I need assistance as soon as possible.,Network,High,Network Team,2025-04-02,In Progress
+534,The system reported a possible security incident while connected to the company network.,Security,Critical,Security Team,2025-01-07,In Progress
+535,The printer shows a paper jam error while connected to the company network.,Printer,Medium,Desktop Support,2025-01-01,In Progress
+536,I need assistance with an unclear technical issue and it affects my daily work.,Other,Medium,Service Desk,2025-12-16,Closed
+537,OneDrive shows sync errors on my laptop.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-05,In Progress
+538,A user clicked on a phishing link after restarting the device.,Security,Critical,Security Team,2025-01-27,Open
+539,The VPN disconnects every few minutes and it affects my daily work.,Network,High,Network Team,2025-09-02,Open
+540,OneDrive shows sync errors since this morning.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-01-05,In Progress
+541,Several users cannot access the internal portal since this morning.,Network,High,Network Team,2025-03-23,In Progress
+542,The VPN connection fails after login since this morning.,Network,High,Network Team,2025-07-13,Open
+543,The software license activation fails while connected to the company network.,Software,Medium,Application Support,2025-11-10,Open
+544,My user permissions are missing after role change.,Access / Accounts,Medium,Service Desk,2025-07-17,Closed
+545,I need assistance with an unclear technical issue and it affects my daily work.,Other,Medium,Service Desk,2025-06-01,Closed
+546,The office printer does not respond while connected to the company network.,Printer,Medium,Desktop Support,2025-11-15,Open
+547,I am not sure which system is causing the issue at the office.,Other,Low,Service Desk,2025-05-15,In Progress
+548,I cannot authenticate with my company credentials on my laptop.,Access / Accounts,Medium,Service Desk,2025-09-30,In Progress
+549,I cannot authenticate with my company credentials while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-10-21,Closed
+550,The VPN connection fails after login when working remotely.,Network,High,Network Team,2025-03-11,In Progress
+551,The office printer does not respond for several users.,Printer,High,Desktop Support,2025-01-12,Closed
+552,My user permissions are missing after role change after the latest update.,Access / Accounts,Medium,Service Desk,2025-11-11,Open
+553,My account is locked after multiple login attempts and I need assistance as soon as possible.,Access / Accounts,High,Service Desk,2025-05-12,Closed
+554,There may be unauthorized access to my account after restarting the device.,Security,Critical,Security Team,2025-01-07,Closed
+555,The browser opened a suspicious website automatically at the office.,Security,Critical,Security Team,2025-11-24,Closed
+556,I cannot send emails outside the company and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-05-09,Closed
+557,Outlook crashes when opening emails when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-07,Open
+558,The second monitor shows no signal after restarting the device.,Hardware,Medium,Desktop Support,2025-03-07,In Progress
+559,The laptop battery drains very quickly.,Hardware,Medium,Desktop Support,2025-11-01,Closed
+560,The Ethernet connection is not working on my desk and it affects my daily work.,Network,High,Network Team,2025-10-25,In Progress
+561,The second monitor shows no signal on my laptop.,Hardware,Medium,Desktop Support,2025-08-17,Closed
+562,My user permissions are missing after role change when working remotely.,Access / Accounts,Medium,Service Desk,2025-05-31,Closed
+563,My MFA code is not accepted.,Access / Accounts,Medium,Service Desk,2025-06-09,In Progress
+564,The internet connection drops during video calls during working hours.,Network,Medium,Network Team,2025-02-16,Closed
+565,I cannot access the HR system at the office.,Access / Accounts,High,Service Desk,2025-02-12,In Progress
+566,I need guidance on using an internal system and I need assistance as soon as possible.,Other,High,Service Desk,2025-11-29,In Progress
+567,I cannot access the HR system.,Access / Accounts,High,Service Desk,2025-04-13,In Progress
+568,I cannot access the HR system since this morning.,Access / Accounts,High,Service Desk,2025-03-24,Closed
+569,Internet connection is very slow in the meeting room and it affects my daily work.,Network,Medium,Network Team,2025-02-18,In Progress
+570,I received a suspicious attachment from an unknown sender and it affects my daily work.,Security,Critical,Security Team,2025-07-30,Open
+571,Several users cannot access the internal portal.,Network,High,Network Team,2025-04-08,In Progress
+572,I cannot log in to the company portal at the office.,Access / Accounts,High,Service Desk,2025-09-27,In Progress
+573,There is an unusual login alert on my account and it affects my daily work.,Security,High,Security Team,2025-11-18,Closed
+574,My account permissions are incorrect.,Access / Accounts,Medium,Service Desk,2025-07-30,Closed
+575,I received a suspicious email asking for my password while connected to the company network.,Security,Critical,Security Team,2025-10-31,Open
+576,The reporting tool crashes when exporting files since this morning.,Software,Medium,Application Support,2025-10-17,Closed
+577,The desktop computer does not power on and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-09-10,Open
+578,The browser opened a suspicious website automatically.,Security,Critical,Security Team,2025-02-26,Open
+579,The software license activation fails at the office.,Software,Medium,Application Support,2025-07-14,In Progress
+580,I need general support from the IT department when working remotely.,Other,Low,Service Desk,2025-11-24,In Progress
+581,I received a suspicious email asking for my password during working hours.,Security,Critical,Security Team,2025-04-24,Open
+582,The application shows an unknown error on startup.,Software,Medium,Application Support,2025-08-07,Open
+583,Network drives are not reachable when working remotely.,Network,High,Network Team,2025-10-03,Open
+584,Several users cannot access the internal portal during working hours.,Network,High,Network Team,2025-03-29,Closed
+585,I cannot connect to the office WiFi since this morning.,Network,Medium,Network Team,2025-02-01,In Progress
+586,Print jobs remain pending after restarting the device.,Printer,Medium,Desktop Support,2025-08-17,In Progress
+587,There is an unspecified problem with my setup on my laptop.,Other,Medium,Service Desk,2025-05-27,In Progress
+588,The network printer is offline on my laptop.,Printer,High,Desktop Support,2025-07-20,Closed
+589,I cannot access internal network drives for several users.,Network,High,Network Team,2025-04-19,Open
+590,I have a technical question about my workstation for several users.,Other,High,Service Desk,2025-06-27,In Progress
+591,The reporting tool crashes when exporting files when working remotely.,Software,Medium,Application Support,2025-06-01,Closed
+592,Teams meetings do not appear in my calendar on my laptop.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-01-19,In Progress
+593,The monitor is not detected after connecting the HDMI cable after restarting the device.,Hardware,Medium,Desktop Support,2025-10-21,Closed
+594,I have a technical question about my workstation.,Other,Low,Service Desk,2025-03-25,Closed
+595,I cannot access the HR system for several users.,Access / Accounts,High,Service Desk,2025-07-30,Open
+596,I cannot access internal network drives.,Network,High,Network Team,2025-08-22,Open
+597,The printer driver is missing and it affects my daily work.,Printer,Medium,Desktop Support,2025-01-07,In Progress
+598,My keyboard stops responding randomly for several users.,Hardware,High,Desktop Support,2025-07-13,Closed
+599,The VPN connection fails after login after the latest update.,Network,High,Network Team,2025-09-06,In Progress
+600,I cannot access SharePoint documents during working hours.,Email / Microsoft 365,High,Microsoft 365 Team,2025-11-08,Closed
+601,Several users cannot access the internal portal during working hours.,Network,High,Network Team,2025-09-15,Open
+602,I cannot log in to the company portal at the office.,Access / Accounts,High,Service Desk,2025-10-11,Closed
+603,My user permissions are missing after role change for several users.,Access / Accounts,High,Service Desk,2025-03-10,In Progress
+604,Teams meetings do not appear in my calendar and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-01-23,Open
+605,My user permissions are missing after role change after restarting the device.,Access / Accounts,Medium,Service Desk,2025-08-08,Closed
+606,A user clicked on a phishing link when working remotely.,Security,Critical,Security Team,2025-02-05,In Progress
+607,I have a technical question about my workstation during working hours.,Other,Low,Service Desk,2025-11-03,Open
+608,The VPN disconnects every few minutes at the office.,Network,High,Network Team,2025-03-23,In Progress
+609,The scanner function is not working after restarting the device.,Printer,High,Desktop Support,2025-06-16,Open
+610,I need access to a business application after restarting the device.,Access / Accounts,Medium,Service Desk,2025-09-04,In Progress
+611,I cannot connect to the office WiFi during working hours.,Network,Medium,Network Team,2025-08-26,In Progress
+612,I need advice about a technical problem when working remotely.,Other,Low,Service Desk,2025-05-19,Closed
+613,The workstation shuts down without warning after the latest update.,Hardware,Medium,Desktop Support,2025-11-13,In Progress
+614,Outlook search does not return results since this morning.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-01-03,Closed
+615,I need general support from the IT department since this morning.,Other,Low,Service Desk,2025-08-25,Closed
+616,The latest update caused the program to stop working after the latest update.,Software,Medium,Application Support,2025-08-17,Closed
+617,The internet connection drops during video calls for several users.,Network,High,Network Team,2025-12-27,Closed
+618,My MFA code is not accepted after the latest update.,Access / Accounts,Medium,Service Desk,2025-06-13,Open
+619,I cannot access the HR system for several users.,Access / Accounts,High,Service Desk,2025-01-11,Open
+620,The system reported a possible security incident and I need assistance as soon as possible.,Security,Critical,Security Team,2025-01-17,In Progress
+621,A file may have been infected with malware after restarting the device.,Security,Critical,Security Team,2025-05-19,In Progress
+622,My laptop screen is flickering after restarting the device.,Hardware,Medium,Desktop Support,2025-03-13,Closed
+623,Internet connection is very slow in the meeting room for several users.,Network,High,Network Team,2025-07-28,Open
+624,There may be unauthorized access to my account since this morning.,Security,Critical,Security Team,2025-05-10,Open
+625,My account permissions are incorrect after the latest update.,Access / Accounts,Medium,Service Desk,2025-10-15,In Progress
+626,Teams meetings do not appear in my calendar when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-05-30,Closed
+627,The application shows an unknown error on startup on my laptop.,Software,Medium,Application Support,2025-06-13,Open
+628,The browser opened a suspicious website automatically at the office.,Security,Critical,Security Team,2025-08-17,In Progress
+629,I cannot access SharePoint documents.,Email / Microsoft 365,High,Microsoft 365 Team,2025-02-12,In Progress
+630,There is an unspecified problem with my setup.,Other,Medium,Service Desk,2025-02-05,Closed
+631,I need advice about a technical problem on my laptop.,Other,Low,Service Desk,2025-01-30,In Progress
+632,The VPN connection fails after login and it affects my daily work.,Network,High,Network Team,2025-12-12,In Progress
+633,I cannot connect to the office WiFi when working remotely.,Network,Medium,Network Team,2025-06-19,Open
+634,The scanner function is not working after restarting the device.,Printer,High,Desktop Support,2025-10-13,Open
+635,Scanned documents are not being sent by email and it affects my daily work.,Printer,Medium,Desktop Support,2025-07-10,Closed
+636,I cannot log in to the company portal after the latest update.,Access / Accounts,High,Service Desk,2025-05-14,Closed
+637,The workstation shuts down without warning.,Hardware,Medium,Desktop Support,2025-11-02,Open
+638,The docking station is not charging my laptop while connected to the company network.,Hardware,Medium,Desktop Support,2025-05-03,Closed
+639,My user permissions are missing after role change since this morning.,Access / Accounts,Medium,Service Desk,2025-06-09,Closed
+640,The network printer is offline.,Printer,High,Desktop Support,2025-12-29,In Progress
+641,The accounting software closes unexpectedly when working remotely.,Software,Medium,Application Support,2025-04-10,Closed
+642,Teams meetings do not appear in my calendar and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-02-24,In Progress
+643,I need access to a business application after restarting the device.,Access / Accounts,Medium,Service Desk,2025-11-11,Closed
+644,The application is not responding after login at the office.,Software,Medium,Application Support,2025-10-19,Open
+645,I need general support from the IT department and I need assistance as soon as possible.,Other,High,Service Desk,2025-01-14,Open
+646,The monitor is not detected after connecting the HDMI cable since this morning.,Hardware,Medium,Desktop Support,2025-08-14,Closed
+647,My account permissions are incorrect on my laptop.,Access / Accounts,Medium,Service Desk,2025-01-27,Open
+648,The VPN connection fails after login at the office.,Network,High,Network Team,2025-08-29,Closed
+649,A user clicked on a phishing link after the latest update.,Security,Critical,Security Team,2025-04-03,In Progress
+650,I cannot access the HR system after the latest update.,Access / Accounts,High,Service Desk,2025-01-25,Closed
+651,Microsoft Teams does not sync my calendar at the office.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-08-08,Open
+652,The desktop computer does not power on after the latest update.,Hardware,Medium,Desktop Support,2025-05-12,Open
+653,The printer shows a paper jam error when working remotely.,Printer,Medium,Desktop Support,2025-10-07,Open
+654,The desktop computer does not power on while connected to the company network.,Hardware,Medium,Desktop Support,2025-11-11,In Progress
+655,There is an unspecified problem with my setup at the office.,Other,Medium,Service Desk,2025-07-04,Open
+656,A business application is running very slowly on my laptop.,Software,Medium,Application Support,2025-02-06,Open
+657,Microsoft Teams does not sync my calendar when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-07-29,In Progress
+658,A business application is running very slowly for several users.,Software,High,Application Support,2025-03-20,Open
+659,The external mouse is not working after the latest update.,Hardware,High,Desktop Support,2025-05-11,Open
+660,The printer prints blank pages.,Printer,Medium,Desktop Support,2025-05-17,In Progress
+661,Microsoft Teams does not sync my calendar after restarting the device.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-09-22,Closed
+662,Email messages are stuck in the outbox at the office.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-02-06,Open
+663,The internet connection drops during video calls and I need assistance as soon as possible.,Network,High,Network Team,2025-09-04,In Progress
+664,The laptop battery drains very quickly during working hours.,Hardware,Medium,Desktop Support,2025-11-17,Open
+665,The laptop battery drains very quickly on my laptop.,Hardware,Medium,Desktop Support,2025-09-28,In Progress
+666,OneDrive files are not syncing correctly for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-02-17,Closed
+667,Scanned documents are not being sent by email since this morning.,Printer,Medium,Desktop Support,2025-04-15,In Progress
+668,The application is not responding after login since this morning.,Software,Medium,Application Support,2025-04-09,Open
+669,Outlook crashes when opening emails after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-05-13,Open
+670,I cannot install the latest software update.,Software,Medium,Application Support,2025-01-03,Closed
+671,I cannot send emails outside the company and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-26,Closed
+672,The printer prints blank pages while connected to the company network.,Printer,Medium,Desktop Support,2025-04-10,Open
+673,I cannot install the latest software update at the office.,Software,Medium,Application Support,2025-05-21,Open
+674,Internet connection is very slow in the meeting room during working hours.,Network,Medium,Network Team,2025-02-14,Open
+675,There may be unauthorized access to my account at the office.,Security,Critical,Security Team,2025-07-28,Open
+676,My keyboard stops responding randomly.,Hardware,Medium,Desktop Support,2025-10-28,In Progress
+677,The docking station is not charging my laptop when working remotely.,Hardware,Medium,Desktop Support,2025-12-09,In Progress
+678,The office printer does not respond at the office.,Printer,Medium,Desktop Support,2025-09-18,In Progress
+679,There is an unusual login alert on my account and I need assistance as soon as possible.,Security,High,Security Team,2025-01-27,In Progress
+680,I need assistance with an unclear technical issue during working hours.,Other,Medium,Service Desk,2025-02-08,In Progress
+681,The scanner function is not working and it affects my daily work.,Printer,High,Desktop Support,2025-09-25,Open
+682,I cannot connect to the office WiFi while connected to the company network.,Network,Medium,Network Team,2025-10-21,Open
+683,Outlook crashes when opening emails at the office.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-13,Open
+684,My laptop screen is flickering during working hours.,Hardware,Medium,Desktop Support,2025-07-17,Closed
+685,I cannot access SharePoint documents when working remotely.,Email / Microsoft 365,High,Microsoft 365 Team,2025-08-19,Open
+686,I cannot access internal network drives while connected to the company network.,Network,High,Network Team,2025-07-11,Closed
+687,The issue does not fit any standard category on my laptop.,Other,Medium,Service Desk,2025-09-26,Open
+688,The software license activation fails.,Software,Medium,Application Support,2025-07-30,Open
+689,I need access to a shared folder while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-02-12,Closed
+690,The corporate wireless network is unavailable while connected to the company network.,Network,Medium,Network Team,2025-03-30,Open
+691,A user clicked on a phishing link during working hours.,Security,Critical,Security Team,2025-01-16,Closed
+692,The application is not responding after login at the office.,Software,Medium,Application Support,2025-02-01,Closed
+693,The VPN disconnects every few minutes on my laptop.,Network,High,Network Team,2025-12-27,Open
+694,The system reported a possible security incident.,Security,Critical,Security Team,2025-09-18,Open
+695,Internet connection is very slow in the meeting room since this morning.,Network,Medium,Network Team,2025-03-08,Open
+696,I need a password reset for my account after the latest update.,Access / Accounts,Medium,Service Desk,2025-09-01,Closed
+697,I cannot authenticate with my company credentials since this morning.,Access / Accounts,Medium,Service Desk,2025-06-11,Open
+698,I cannot authenticate with my company credentials since this morning.,Access / Accounts,Medium,Service Desk,2025-02-19,In Progress
+699,OneDrive files are not syncing correctly during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-22,Closed
+700,The corporate wireless network is unavailable after restarting the device.,Network,Medium,Network Team,2025-04-10,In Progress
+701,I need guidance on using an internal system.,Other,Low,Service Desk,2025-02-26,Closed
+702,The application is not responding after login since this morning.,Software,Medium,Application Support,2025-09-04,Open
+703,The system reported a possible security incident and I need assistance as soon as possible.,Security,Critical,Security Team,2025-08-19,Closed
+704,I have a question about company IT tools.,Other,Low,Service Desk,2025-01-08,Closed
+705,The laptop battery drains very quickly since this morning.,Hardware,Medium,Desktop Support,2025-10-01,Open
+706,The Ethernet connection is not working on my desk since this morning.,Network,High,Network Team,2025-04-16,In Progress
+707,The CRM application freezes when I open customer records after restarting the device.,Software,Medium,Application Support,2025-07-05,Closed
+708,The ERP system does not load correctly after restarting the device.,Software,Medium,Application Support,2025-04-30,Closed
+709,I received a suspicious attachment from an unknown sender after the latest update.,Security,Critical,Security Team,2025-11-05,Closed
+710,I have a technical question about my workstation during working hours.,Other,Low,Service Desk,2025-09-02,In Progress
+711,I cannot access internal network drives after the latest update.,Network,High,Network Team,2025-03-25,Open
+712,My antivirus detected a threat on the computer at the office.,Security,Critical,Security Team,2025-01-23,In Progress
+713,Microsoft Teams does not sync my calendar since this morning.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-03-31,Closed
+714,Network drives are not reachable after restarting the device.,Network,High,Network Team,2025-06-27,Open
+715,The docking station is not charging my laptop after the latest update.,Hardware,Medium,Desktop Support,2025-06-13,Open
+716,The desktop computer does not power on for several users.,Hardware,High,Desktop Support,2025-03-15,Closed
+717,My user permissions are missing after role change on my laptop.,Access / Accounts,Medium,Service Desk,2025-07-06,In Progress
+718,I am not sure which system is causing the issue.,Other,Low,Service Desk,2025-01-13,Closed
+719,My user permissions are missing after role change during working hours.,Access / Accounts,Medium,Service Desk,2025-10-10,Open
+720,I need assistance with an unclear technical issue on my laptop.,Other,Medium,Service Desk,2025-05-02,Closed
+721,The printer driver is missing during working hours.,Printer,Medium,Desktop Support,2025-01-06,Closed
+722,Possible malware warning appeared on my workstation while connected to the company network.,Security,Critical,Security Team,2025-11-30,Open
+723,My keyboard stops responding randomly and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-06-04,In Progress
+724,The corporate wireless network is unavailable when working remotely.,Network,Medium,Network Team,2025-05-30,Closed
+725,Internet connection is very slow in the meeting room and I need assistance as soon as possible.,Network,High,Network Team,2025-12-20,Open
+726,The corporate wireless network is unavailable since this morning.,Network,Medium,Network Team,2025-11-07,Closed
+727,I cannot send emails outside the company and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-07-16,Closed
+728,I cannot send emails outside the company on my laptop.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-05-08,In Progress
+729,Network drives are not reachable and I need assistance as soon as possible.,Network,High,Network Team,2025-02-04,In Progress
+730,Microsoft Teams does not sync my calendar and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-18,In Progress
+731,Teams meetings do not appear in my calendar and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-02-19,Closed
+732,I need guidance on using an internal system when working remotely.,Other,Low,Service Desk,2025-07-23,Open
+733,The printer shows a paper jam error since this morning.,Printer,Medium,Desktop Support,2025-12-12,Closed
+734,The application is not responding after login for several users.,Software,High,Application Support,2025-12-11,In Progress
+735,The printer driver is missing.,Printer,Medium,Desktop Support,2025-09-14,In Progress
+736,OneDrive files are not syncing correctly when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-05-28,Open
+737,There may be unauthorized access to my account on my laptop.,Security,Critical,Security Team,2025-03-25,Open
+738,I cannot access SharePoint documents and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-08-10,Open
+739,I cannot access the HR system on my laptop.,Access / Accounts,High,Service Desk,2025-05-30,Open
+740,The printer driver is missing for several users.,Printer,High,Desktop Support,2025-09-05,Closed
+741,I need help with a general IT request when working remotely.,Other,Low,Service Desk,2025-06-13,In Progress
+742,I cannot connect to the office WiFi.,Network,Medium,Network Team,2025-06-01,In Progress
+743,The printer driver is missing during working hours.,Printer,Medium,Desktop Support,2025-07-31,In Progress
+744,The laptop battery drains very quickly and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-04-12,In Progress
+745,I need advice about a technical problem for several users.,Other,High,Service Desk,2025-02-14,Open
+746,There is an unusual login alert on my account after restarting the device.,Security,High,Security Team,2025-08-02,In Progress
+747,There is an unusual login alert on my account for several users.,Security,High,Security Team,2025-11-03,In Progress
+748,My laptop screen is flickering during working hours.,Hardware,Medium,Desktop Support,2025-12-28,In Progress
+749,I cannot access SharePoint documents on my laptop.,Email / Microsoft 365,High,Microsoft 365 Team,2025-12-28,In Progress
+750,I cannot access SharePoint documents during working hours.,Email / Microsoft 365,High,Microsoft 365 Team,2025-05-15,In Progress
+751,I cannot install the latest software update during working hours.,Software,Medium,Application Support,2025-11-02,In Progress
+752,My antivirus detected a threat on the computer while connected to the company network.,Security,Critical,Security Team,2025-12-14,Open
+753,I have a question about company IT tools when working remotely.,Other,Low,Service Desk,2025-08-28,Open
+754,My user permissions are missing after role change and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-01-07,In Progress
+755,My account permissions are incorrect at the office.,Access / Accounts,Medium,Service Desk,2026-01-01,Open
+756,I cannot send emails outside the company since this morning.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-10-21,Closed
+757,My account permissions are incorrect after the latest update.,Access / Accounts,Medium,Service Desk,2025-07-06,Open
+758,My laptop screen is flickering and it affects my daily work.,Hardware,Medium,Desktop Support,2025-11-27,In Progress
+759,I received a suspicious attachment from an unknown sender after restarting the device.,Security,Critical,Security Team,2025-03-13,In Progress
+760,The second monitor shows no signal since this morning.,Hardware,Medium,Desktop Support,2025-04-03,Open
+761,The latest update caused the program to stop working and it affects my daily work.,Software,Medium,Application Support,2025-12-16,Closed
+762,My account permissions are incorrect on my laptop.,Access / Accounts,Medium,Service Desk,2025-08-21,Open
+763,The issue does not fit any standard category after the latest update.,Other,Medium,Service Desk,2025-09-25,Open
+764,Print jobs remain pending when working remotely.,Printer,Medium,Desktop Support,2025-07-31,Open
+765,Scanned documents are not being sent by email during working hours.,Printer,Medium,Desktop Support,2025-06-07,Closed
+766,The laptop battery drains very quickly and it affects my daily work.,Hardware,Medium,Desktop Support,2025-10-22,Closed
+767,I cannot log in to the company portal on my laptop.,Access / Accounts,High,Service Desk,2025-12-06,In Progress
+768,I am not sure which system is causing the issue after the latest update.,Other,Low,Service Desk,2025-10-08,Closed
+769,I cannot log in to the company portal during working hours.,Access / Accounts,High,Service Desk,2025-09-11,Open
+770,I cannot access SharePoint documents while connected to the company network.,Email / Microsoft 365,High,Microsoft 365 Team,2025-03-02,Open
+771,The laptop battery drains very quickly after the latest update.,Hardware,Medium,Desktop Support,2025-09-27,Open
+772,There is an unusual login alert on my account after restarting the device.,Security,High,Security Team,2025-09-29,Closed
+773,A file may have been infected with malware while connected to the company network.,Security,Critical,Security Team,2025-12-20,In Progress
+774,My MFA code is not accepted during working hours.,Access / Accounts,Medium,Service Desk,2025-09-19,In Progress
+775,The second monitor shows no signal since this morning.,Hardware,Medium,Desktop Support,2025-11-15,In Progress
+776,I cannot send emails outside the company on my laptop.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-17,Open
+777,The internet connection drops during video calls.,Network,Medium,Network Team,2025-10-20,Closed
+778,My user permissions are missing after role change on my laptop.,Access / Accounts,Medium,Service Desk,2025-01-14,Closed
+779,There is an unusual login alert on my account and I need assistance as soon as possible.,Security,High,Security Team,2025-11-27,Closed
+780,There is an unusual login alert on my account.,Security,High,Security Team,2025-03-08,Closed
+781,I need a password reset for my account after restarting the device.,Access / Accounts,Medium,Service Desk,2025-12-24,Closed
+782,The issue does not fit any standard category and I need assistance as soon as possible.,Other,High,Service Desk,2025-02-17,Closed
+783,The monitor is not detected after connecting the HDMI cable after the latest update.,Hardware,Medium,Desktop Support,2025-11-03,Closed
+784,The internet connection drops during video calls.,Network,Medium,Network Team,2025-07-12,In Progress
+785,The printer queue is stuck after the latest update.,Printer,Medium,Desktop Support,2025-05-23,Open
+786,I cannot access internal network drives after the latest update.,Network,High,Network Team,2025-06-02,Closed
+787,The browser opened a suspicious website automatically and I need assistance as soon as possible.,Security,Critical,Security Team,2025-12-01,Closed
+788,A user clicked on a phishing link when working remotely.,Security,Critical,Security Team,2025-02-16,Closed
+789,My antivirus detected a threat on the computer after the latest update.,Security,Critical,Security Team,2025-04-27,In Progress
+790,The internet connection drops during video calls since this morning.,Network,Medium,Network Team,2025-08-11,Closed
+791,Microsoft Teams does not sync my calendar since this morning.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-07-17,Open
+792,I received a suspicious email asking for my password and it affects my daily work.,Security,Critical,Security Team,2025-04-20,In Progress
+793,Possible malware warning appeared on my workstation since this morning.,Security,Critical,Security Team,2025-07-06,Closed
+794,The printer shows a paper jam error during working hours.,Printer,Medium,Desktop Support,2025-08-29,In Progress
+795,I cannot print PDF documents while connected to the company network.,Printer,Medium,Desktop Support,2025-11-08,In Progress
+796,Several users cannot access the internal portal when working remotely.,Network,High,Network Team,2025-07-15,Closed
+797,My account permissions are incorrect at the office.,Access / Accounts,Medium,Service Desk,2025-06-24,Closed
+798,The laptop fan is very loud during working hours.,Hardware,Medium,Desktop Support,2025-05-24,Closed
+799,The latest update caused the program to stop working and I need assistance as soon as possible.,Software,High,Application Support,2025-05-15,Open
+800,I received a suspicious attachment from an unknown sender while connected to the company network.,Security,Critical,Security Team,2025-11-11,In Progress
+801,There is an unspecified problem with my setup and it affects my daily work.,Other,Medium,Service Desk,2025-09-21,In Progress
+802,The printer queue is stuck after restarting the device.,Printer,Medium,Desktop Support,2025-05-24,In Progress
+803,My keyboard stops responding randomly while connected to the company network.,Hardware,Medium,Desktop Support,2025-08-16,Open
+804,I need access to a shared folder and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-05-29,In Progress
+805,The internet connection drops during video calls and it affects my daily work.,Network,Medium,Network Team,2025-09-03,In Progress
+806,The printer prints blank pages and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-03-19,In Progress
+807,My user permissions are missing after role change after the latest update.,Access / Accounts,Medium,Service Desk,2025-07-10,Open
+808,The monitor is not detected after connecting the HDMI cable for several users.,Hardware,High,Desktop Support,2025-01-20,Open
+809,There may be unauthorized access to my account for several users.,Security,Critical,Security Team,2025-09-22,Closed
+810,My account permissions are incorrect while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-04-25,Open
+811,I need general support from the IT department since this morning.,Other,Low,Service Desk,2025-07-27,Open
+812,The shared mailbox is not visible in Outlook.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-09-17,In Progress
+813,Outlook crashes when opening emails when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-08-08,In Progress
+814,The laptop fan is very loud during working hours.,Hardware,Medium,Desktop Support,2025-10-26,Closed
+815,I have a question about company IT tools during working hours.,Other,Low,Service Desk,2025-02-09,Open
+816,I need general support from the IT department.,Other,Low,Service Desk,2025-04-16,In Progress
+817,The laptop fan is very loud when working remotely.,Hardware,Medium,Desktop Support,2025-04-07,Closed
+818,The corporate wireless network is unavailable while connected to the company network.,Network,Medium,Network Team,2025-12-01,Closed
+819,I cannot access the HR system when working remotely.,Access / Accounts,High,Service Desk,2025-07-23,Open
+820,I need access to a business application after restarting the device.,Access / Accounts,Medium,Service Desk,2025-03-22,In Progress
+821,My keyboard stops responding randomly while connected to the company network.,Hardware,Medium,Desktop Support,2025-10-09,In Progress
+822,I need access to a business application at the office.,Access / Accounts,Medium,Service Desk,2025-03-14,Closed
+823,I cannot access internal network drives and I need assistance as soon as possible.,Network,High,Network Team,2025-11-23,In Progress
+824,The latest update caused the program to stop working while connected to the company network.,Software,Medium,Application Support,2025-10-01,Open
+825,The workstation shuts down without warning since this morning.,Hardware,Medium,Desktop Support,2025-04-02,In Progress
+826,Internet connection is very slow in the meeting room at the office.,Network,Medium,Network Team,2025-05-25,In Progress
+827,The network printer is offline during working hours.,Printer,High,Desktop Support,2025-12-31,Closed
+828,The external mouse is not working for several users.,Hardware,High,Desktop Support,2025-02-16,Closed
+829,The VPN connection fails after login while connected to the company network.,Network,High,Network Team,2025-01-04,Closed
+830,I need assistance with an unclear technical issue at the office.,Other,Medium,Service Desk,2025-09-05,In Progress
+831,The latest update caused the program to stop working on my laptop.,Software,Medium,Application Support,2025-12-18,Open
+832,I need a password reset for my account and I need assistance as soon as possible.,Access / Accounts,High,Service Desk,2025-02-01,In Progress
+833,The application is not responding after login after the latest update.,Software,Medium,Application Support,2025-03-12,Closed
+834,A user clicked on a phishing link and I need assistance as soon as possible.,Security,Critical,Security Team,2025-04-30,Closed
+835,I need access to a shared folder after the latest update.,Access / Accounts,Medium,Service Desk,2025-07-09,Open
+836,There may be unauthorized access to my account and it affects my daily work.,Security,Critical,Security Team,2025-09-17,In Progress
+837,Scanned documents are not being sent by email after the latest update.,Printer,Medium,Desktop Support,2025-04-26,Open
+838,The second monitor shows no signal for several users.,Hardware,High,Desktop Support,2025-10-31,Open
+839,The browser opened a suspicious website automatically during working hours.,Security,Critical,Security Team,2025-09-28,Closed
+840,I cannot install the latest software update after restarting the device.,Software,Medium,Application Support,2025-05-04,Open
+841,The VPN connection fails after login since this morning.,Network,High,Network Team,2025-07-10,Closed
+842,The office printer does not respond on my laptop.,Printer,Medium,Desktop Support,2025-08-26,Open
+843,I have a question about company IT tools since this morning.,Other,Low,Service Desk,2025-09-07,Open
+844,I cannot log in to the company portal on my laptop.,Access / Accounts,High,Service Desk,2025-08-15,In Progress
+845,Print jobs remain pending since this morning.,Printer,Medium,Desktop Support,2025-01-08,Closed
+846,I cannot access the HR system after the latest update.,Access / Accounts,High,Service Desk,2025-11-23,Open
+847,Internet connection is very slow in the meeting room at the office.,Network,Medium,Network Team,2025-05-07,Open
+848,I cannot access the HR system for several users.,Access / Accounts,High,Service Desk,2025-03-05,Closed
+849,Outlook crashes when opening emails for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-01-08,In Progress
+850,I received a suspicious attachment from an unknown sender for several users.,Security,Critical,Security Team,2025-12-11,Open
+851,A business application is running very slowly after the latest update.,Software,Medium,Application Support,2025-10-14,In Progress
+852,Network drives are not reachable on my laptop.,Network,High,Network Team,2025-04-02,In Progress
+853,I cannot authenticate with my company credentials during working hours.,Access / Accounts,Medium,Service Desk,2025-01-11,Closed
+854,The accounting software closes unexpectedly and it affects my daily work.,Software,Medium,Application Support,2025-07-05,Open
+855,The shared mailbox is not visible in Outlook and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-12-22,Open
+856,Possible malware warning appeared on my workstation at the office.,Security,Critical,Security Team,2025-05-09,Open
+857,I need access to a business application since this morning.,Access / Accounts,Medium,Service Desk,2025-10-20,In Progress
+858,There is an unusual login alert on my account and it affects my daily work.,Security,High,Security Team,2025-05-23,Closed
+859,Network drives are not reachable since this morning.,Network,High,Network Team,2025-04-12,Closed
+860,Several users cannot access the internal portal after restarting the device.,Network,High,Network Team,2025-07-02,Closed
+861,The docking station is not charging my laptop while connected to the company network.,Hardware,Medium,Desktop Support,2025-09-06,In Progress
+862,The application is not responding after login.,Software,Medium,Application Support,2025-01-12,In Progress
+863,I cannot log in to the company portal after restarting the device.,Access / Accounts,High,Service Desk,2025-07-04,Closed
+864,I need general support from the IT department and it affects my daily work.,Other,Low,Service Desk,2025-09-06,Open
+865,My antivirus detected a threat on the computer while connected to the company network.,Security,Critical,Security Team,2025-03-22,Open
+866,The accounting software closes unexpectedly after restarting the device.,Software,Medium,Application Support,2025-09-05,Closed
+867,I need a password reset for my account after restarting the device.,Access / Accounts,Medium,Service Desk,2025-12-19,Open
+868,My user permissions are missing after role change on my laptop.,Access / Accounts,Medium,Service Desk,2025-09-22,Open
+869,The reporting tool crashes when exporting files since this morning.,Software,Medium,Application Support,2025-03-24,Open
+870,A business application is running very slowly after the latest update.,Software,Medium,Application Support,2025-09-12,Open
+871,The second monitor shows no signal while connected to the company network.,Hardware,Medium,Desktop Support,2025-05-09,In Progress
+872,I cannot print PDF documents for several users.,Printer,High,Desktop Support,2025-06-20,Closed
+873,The laptop fan is very loud for several users.,Hardware,High,Desktop Support,2025-09-08,In Progress
+874,The shared mailbox is not visible in Outlook during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-08-22,Open
+875,I need help with a general IT request and I need assistance as soon as possible.,Other,High,Service Desk,2025-06-02,Closed
+876,I need assistance with an unclear technical issue during working hours.,Other,Medium,Service Desk,2025-02-23,Open
+877,I cannot install the latest software update.,Software,Medium,Application Support,2025-12-13,Closed
+878,The printer queue is stuck since this morning.,Printer,Medium,Desktop Support,2025-11-02,In Progress
+879,The external mouse is not working at the office.,Hardware,High,Desktop Support,2025-02-21,In Progress
+880,The printer prints blank pages on my laptop.,Printer,Medium,Desktop Support,2025-01-20,Open
+881,I have a technical question about my workstation.,Other,Low,Service Desk,2025-07-20,Open
+882,The application shows an unknown error on startup and it affects my daily work.,Software,Medium,Application Support,2025-10-29,Closed
+883,The desktop computer does not power on after the latest update.,Hardware,Medium,Desktop Support,2025-02-09,Closed
+884,The desktop computer does not power on and it affects my daily work.,Hardware,Medium,Desktop Support,2025-01-04,In Progress
+885,My account permissions are incorrect after the latest update.,Access / Accounts,Medium,Service Desk,2025-07-03,Closed
+886,Microsoft Teams does not sync my calendar while connected to the company network.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-04-11,In Progress
+887,The second monitor shows no signal since this morning.,Hardware,Medium,Desktop Support,2025-02-09,Open
+888,The monitor is not detected after connecting the HDMI cable at the office.,Hardware,Medium,Desktop Support,2025-04-16,Open
+889,The reporting tool crashes when exporting files at the office.,Software,Medium,Application Support,2025-07-04,In Progress
+890,A business application is running very slowly while connected to the company network.,Software,Medium,Application Support,2025-05-19,In Progress
+891,The accounting software closes unexpectedly and I need assistance as soon as possible.,Software,High,Application Support,2025-09-11,Closed
+892,The desktop computer does not power on after restarting the device.,Hardware,Medium,Desktop Support,2025-04-20,In Progress
+893,There is an unspecified problem with my setup and it affects my daily work.,Other,Medium,Service Desk,2025-09-26,Open
+894,I cannot send emails outside the company and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-09-04,In Progress
+895,I cannot print PDF documents and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-05-28,Open
+896,There is an unusual login alert on my account when working remotely.,Security,High,Security Team,2025-08-28,Open
+897,I need advice about a technical problem while connected to the company network.,Other,Low,Service Desk,2025-10-27,Closed
+898,I cannot print PDF documents while connected to the company network.,Printer,Medium,Desktop Support,2025-04-11,Closed
+899,The shared mailbox is not visible in Outlook and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-10-12,Closed
+900,My laptop screen is flickering when working remotely.,Hardware,Medium,Desktop Support,2025-01-28,Open
+901,The latest update caused the program to stop working and I need assistance as soon as possible.,Software,High,Application Support,2025-07-16,Closed
+902,My laptop screen is flickering and it affects my daily work.,Hardware,Medium,Desktop Support,2025-12-21,Closed
+903,The VPN connection fails after login during working hours.,Network,High,Network Team,2025-10-20,Closed
+904,My account is locked after multiple login attempts for several users.,Access / Accounts,High,Service Desk,2025-12-13,Closed
+905,The Ethernet connection is not working on my desk and it affects my daily work.,Network,High,Network Team,2025-03-31,In Progress
+906,The reporting tool crashes when exporting files at the office.,Software,Medium,Application Support,2025-12-22,In Progress
+907,I need assistance with an unclear technical issue since this morning.,Other,Medium,Service Desk,2025-10-18,In Progress
+908,I cannot log in to the company portal after the latest update.,Access / Accounts,High,Service Desk,2025-02-01,In Progress
+909,I need help with a general IT request on my laptop.,Other,Low,Service Desk,2025-05-30,In Progress
+910,Email messages are stuck in the outbox and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-04-14,Closed
+911,The ERP system does not load correctly after restarting the device.,Software,Medium,Application Support,2025-09-16,Open
+912,The office printer does not respond after the latest update.,Printer,Medium,Desktop Support,2025-12-11,Closed
+913,The application is not responding after login after the latest update.,Software,Medium,Application Support,2025-01-07,Open
+914,The VPN disconnects every few minutes at the office.,Network,High,Network Team,2025-05-05,Closed
+915,OneDrive shows sync errors when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-01-03,In Progress
+916,There is an unusual login alert on my account during working hours.,Security,High,Security Team,2025-11-01,Open
+917,The printer shows a paper jam error after the latest update.,Printer,Medium,Desktop Support,2025-04-21,Open
+918,My antivirus detected a threat on the computer during working hours.,Security,Critical,Security Team,2025-04-23,Closed
+919,I received a suspicious attachment from an unknown sender and I need assistance as soon as possible.,Security,Critical,Security Team,2025-04-16,Closed
+920,I need general support from the IT department since this morning.,Other,Low,Service Desk,2025-02-24,Open
+921,The docking station is not charging my laptop while connected to the company network.,Hardware,Medium,Desktop Support,2025-11-12,Closed
+922,The application is not responding after login when working remotely.,Software,Medium,Application Support,2025-12-13,Closed
+923,My user permissions are missing after role change on my laptop.,Access / Accounts,Medium,Service Desk,2025-06-04,Open
+924,Microsoft Teams does not sync my calendar after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-05-13,In Progress
+925,I cannot install the latest software update for several users.,Software,High,Application Support,2025-06-04,Closed
+926,The CRM application freezes when I open customer records after restarting the device.,Software,Medium,Application Support,2025-06-11,In Progress
+927,The VPN disconnects every few minutes and it affects my daily work.,Network,High,Network Team,2025-12-26,In Progress
+928,I received a suspicious attachment from an unknown sender and it affects my daily work.,Security,Critical,Security Team,2025-10-30,Open
+929,The second monitor shows no signal on my laptop.,Hardware,Medium,Desktop Support,2025-04-18,Closed
+930,The laptop battery drains very quickly while connected to the company network.,Hardware,Medium,Desktop Support,2025-10-26,Closed
+931,The scanner function is not working on my laptop.,Printer,High,Desktop Support,2025-02-12,Open
+932,The second monitor shows no signal and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-12-22,In Progress
+933,I cannot connect to the office WiFi while connected to the company network.,Network,Medium,Network Team,2025-09-29,Open
+934,The office printer does not respond after the latest update.,Printer,Medium,Desktop Support,2025-08-08,Closed
+935,The latest update caused the program to stop working and it affects my daily work.,Software,Medium,Application Support,2025-11-13,Closed
+936,The desktop computer does not power on when working remotely.,Hardware,Medium,Desktop Support,2025-09-16,Closed
+937,The system reported a possible security incident after restarting the device.,Security,Critical,Security Team,2025-11-06,Closed
+938,A user clicked on a phishing link after restarting the device.,Security,Critical,Security Team,2025-11-21,Closed
+939,The accounting software closes unexpectedly and it affects my daily work.,Software,Medium,Application Support,2025-03-06,Open
+940,The printer queue is stuck when working remotely.,Printer,Medium,Desktop Support,2025-09-04,Open
+941,A business application is running very slowly and it affects my daily work.,Software,Medium,Application Support,2025-02-17,Open
+942,The corporate wireless network is unavailable after restarting the device.,Network,Medium,Network Team,2025-08-04,Open
+943,I cannot send emails outside the company.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-10-18,Open
+944,I cannot install the latest software update when working remotely.,Software,Medium,Application Support,2025-12-12,In Progress
+945,The browser opened a suspicious website automatically after the latest update.,Security,Critical,Security Team,2025-09-30,In Progress
+946,The application is not responding after login for several users.,Software,High,Application Support,2025-02-02,Open
+947,My antivirus detected a threat on the computer and it affects my daily work.,Security,Critical,Security Team,2025-07-11,Closed
+948,I need access to a business application and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-12-04,Closed
+949,I am not sure which system is causing the issue and I need assistance as soon as possible.,Other,High,Service Desk,2025-03-30,Open
+950,The application shows an unknown error on startup during working hours.,Software,Medium,Application Support,2025-11-22,Open
+951,The printer driver is missing and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-03-17,Closed
+952,The CRM application freezes when I open customer records when working remotely.,Software,Medium,Application Support,2025-06-15,Closed
+953,My MFA code is not accepted while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-06-24,In Progress
+954,The application shows an unknown error on startup at the office.,Software,Medium,Application Support,2025-06-22,Open
+955,My MFA code is not accepted and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-02-08,Open
+956,Outlook crashes when opening emails after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-06-21,In Progress
+957,I need advice about a technical problem.,Other,Low,Service Desk,2025-04-30,In Progress
+958,Outlook crashes when opening emails.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-10-14,In Progress
+959,My user permissions are missing after role change when working remotely.,Access / Accounts,Medium,Service Desk,2025-08-06,Closed
+960,Teams meetings do not appear in my calendar.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-12-02,Closed
+961,I am not sure which system is causing the issue during working hours.,Other,Low,Service Desk,2025-03-19,Closed
+962,Several users cannot access the internal portal after restarting the device.,Network,High,Network Team,2025-05-17,In Progress
+963,Scanned documents are not being sent by email during working hours.,Printer,Medium,Desktop Support,2025-02-16,Open
+964,The network printer is offline and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-07-21,Open
+965,The printer prints blank pages for several users.,Printer,High,Desktop Support,2025-06-11,Closed
+966,The printer driver is missing.,Printer,Medium,Desktop Support,2025-10-22,In Progress
+967,My user permissions are missing after role change for several users.,Access / Accounts,High,Service Desk,2025-12-20,In Progress
+968,The laptop fan is very loud after the latest update.,Hardware,Medium,Desktop Support,2025-02-17,Open
+969,The second monitor shows no signal while connected to the company network.,Hardware,Medium,Desktop Support,2025-12-21,Open
+970,The laptop battery drains very quickly.,Hardware,Medium,Desktop Support,2025-11-08,In Progress
+971,My account permissions are incorrect since this morning.,Access / Accounts,Medium,Service Desk,2025-04-09,In Progress
+972,The monitor is not detected after connecting the HDMI cable while connected to the company network.,Hardware,Medium,Desktop Support,2025-12-12,Open
+973,I need assistance with an unclear technical issue since this morning.,Other,Medium,Service Desk,2025-12-01,In Progress
+974,The shared mailbox is not visible in Outlook during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-27,In Progress
+975,There is an unspecified problem with my setup.,Other,Medium,Service Desk,2025-07-20,In Progress
+976,My MFA code is not accepted at the office.,Access / Accounts,Medium,Service Desk,2025-10-11,Open
+977,I cannot access SharePoint documents for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-02-04,Closed
+978,The application is not responding after login.,Software,Medium,Application Support,2025-06-06,Closed
+979,The external mouse is not working at the office.,Hardware,High,Desktop Support,2025-10-08,In Progress
+980,My laptop screen is flickering on my laptop.,Hardware,Medium,Desktop Support,2025-05-06,In Progress
+981,The monitor is not detected after connecting the HDMI cable after restarting the device.,Hardware,Medium,Desktop Support,2025-05-09,Closed
+982,OneDrive shows sync errors after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-08-17,Closed
+983,The printer shows a paper jam error on my laptop.,Printer,Medium,Desktop Support,2025-08-26,In Progress
+984,I need guidance on using an internal system on my laptop.,Other,Low,Service Desk,2025-02-05,In Progress
+985,My account permissions are incorrect since this morning.,Access / Accounts,Medium,Service Desk,2025-09-28,Closed
+986,The reporting tool crashes when exporting files and I need assistance as soon as possible.,Software,High,Application Support,2025-10-07,In Progress
+987,The printer queue is stuck after restarting the device.,Printer,Medium,Desktop Support,2025-09-26,In Progress
+988,My laptop screen is flickering.,Hardware,Medium,Desktop Support,2025-09-10,Closed
+989,I received a suspicious email asking for my password after the latest update.,Security,Critical,Security Team,2025-12-23,Open
+990,The ERP system does not load correctly when working remotely.,Software,Medium,Application Support,2025-10-07,In Progress
+991,The network printer is offline while connected to the company network.,Printer,High,Desktop Support,2025-05-15,Closed
+992,The office printer does not respond after the latest update.,Printer,Medium,Desktop Support,2025-02-22,In Progress
+993,The printer queue is stuck.,Printer,Medium,Desktop Support,2025-05-23,Open
+994,My keyboard stops responding randomly and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-06-03,Closed
+995,The corporate wireless network is unavailable since this morning.,Network,Medium,Network Team,2025-10-01,In Progress
+996,The laptop battery drains very quickly.,Hardware,Medium,Desktop Support,2025-10-27,In Progress
+997,The Ethernet connection is not working on my desk after the latest update.,Network,High,Network Team,2025-06-14,Open
+998,The office printer does not respond when working remotely.,Printer,Medium,Desktop Support,2025-09-15,Open
+999,Print jobs remain pending.,Printer,Medium,Desktop Support,2025-07-24,Open
+1000,I cannot connect to the office WiFi on my laptop.,Network,Medium,Network Team,2025-05-29,In Progress
+1001,The accounting software closes unexpectedly when working remotely.,Software,Medium,Application Support,2025-09-08,Open
+1002,The shared mailbox is not visible in Outlook and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-12-08,Closed
+1003,The laptop battery drains very quickly on my laptop.,Hardware,Medium,Desktop Support,2025-05-09,Closed
+1004,I need assistance with an unclear technical issue and I need assistance as soon as possible.,Other,High,Service Desk,2025-04-27,Closed
+1005,The internet connection drops during video calls for several users.,Network,High,Network Team,2025-03-11,Open
+1006,I have a technical question about my workstation and I need assistance as soon as possible.,Other,High,Service Desk,2025-06-19,In Progress
+1007,The Ethernet connection is not working on my desk when working remotely.,Network,High,Network Team,2025-02-04,In Progress
+1008,I cannot send emails outside the company.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-22,Open
+1009,I need a password reset for my account when working remotely.,Access / Accounts,Medium,Service Desk,2025-12-13,In Progress
+1010,I have a technical question about my workstation since this morning.,Other,Low,Service Desk,2025-06-05,Closed
+1011,The printer driver is missing after restarting the device.,Printer,Medium,Desktop Support,2025-03-03,Open
+1012,Several users cannot access the internal portal when working remotely.,Network,High,Network Team,2025-04-15,Closed
+1013,My keyboard stops responding randomly.,Hardware,Medium,Desktop Support,2025-11-01,Open
+1014,My antivirus detected a threat on the computer since this morning.,Security,Critical,Security Team,2025-05-26,Closed
+1015,I need assistance with an unclear technical issue after restarting the device.,Other,Medium,Service Desk,2025-11-13,In Progress
+1016,The Ethernet connection is not working on my desk and it affects my daily work.,Network,High,Network Team,2025-06-27,Open
+1017,Print jobs remain pending.,Printer,Medium,Desktop Support,2025-05-01,Closed
+1018,My account is locked after multiple login attempts after the latest update.,Access / Accounts,Medium,Service Desk,2025-10-19,In Progress
+1019,Possible malware warning appeared on my workstation after restarting the device.,Security,Critical,Security Team,2025-02-20,Closed
+1020,OneDrive shows sync errors.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-01-07,In Progress
+1021,The system reported a possible security incident and it affects my daily work.,Security,Critical,Security Team,2025-05-22,Open
+1022,The application is not responding after login at the office.,Software,Medium,Application Support,2025-04-20,Open
+1023,I need guidance on using an internal system since this morning.,Other,Low,Service Desk,2025-08-24,Open
+1024,I need access to a business application at the office.,Access / Accounts,Medium,Service Desk,2025-07-16,Open
+1025,I cannot access SharePoint documents on my laptop.,Email / Microsoft 365,High,Microsoft 365 Team,2025-02-19,In Progress
+1026,I need general support from the IT department and I need assistance as soon as possible.,Other,High,Service Desk,2025-01-13,In Progress
+1027,A business application is running very slowly and I need assistance as soon as possible.,Software,High,Application Support,2025-05-31,In Progress
+1028,My user permissions are missing after role change and it affects my daily work.,Access / Accounts,Medium,Service Desk,2025-12-27,Open
+1029,I cannot log in to the company portal and it affects my daily work.,Access / Accounts,High,Service Desk,2025-02-04,Open
+1030,Several users cannot access the internal portal and I need assistance as soon as possible.,Network,High,Network Team,2025-11-17,Open
+1031,The application is not responding after login.,Software,Medium,Application Support,2025-03-09,Open
+1032,The office printer does not respond on my laptop.,Printer,Medium,Desktop Support,2025-11-11,Closed
+1033,A user clicked on a phishing link and I need assistance as soon as possible.,Security,Critical,Security Team,2025-08-09,In Progress
+1034,The scanner function is not working while connected to the company network.,Printer,High,Desktop Support,2025-05-18,Open
+1035,I need access to a business application and I need assistance as soon as possible.,Access / Accounts,High,Service Desk,2025-04-05,Closed
+1036,I need assistance with an unclear technical issue and I need assistance as soon as possible.,Other,High,Service Desk,2025-01-14,In Progress
+1037,The laptop battery drains very quickly.,Hardware,Medium,Desktop Support,2025-02-19,Closed
+1038,I received a suspicious attachment from an unknown sender at the office.,Security,Critical,Security Team,2025-05-08,Open
+1039,The network printer is offline during working hours.,Printer,High,Desktop Support,2025-01-01,In Progress
+1040,Scanned documents are not being sent by email after restarting the device.,Printer,Medium,Desktop Support,2025-02-12,In Progress
+1041,The workstation shuts down without warning and it affects my daily work.,Hardware,Medium,Desktop Support,2025-01-03,Closed
+1042,I need guidance on using an internal system since this morning.,Other,Low,Service Desk,2025-12-19,Closed
+1043,I cannot log in to the company portal and I need assistance as soon as possible.,Access / Accounts,High,Service Desk,2025-08-27,Closed
+1044,The printer queue is stuck.,Printer,Medium,Desktop Support,2025-08-16,In Progress
+1045,Outlook crashes when opening emails during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-06-02,Closed
+1046,The laptop battery drains very quickly and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-11-27,In Progress
+1047,The monitor is not detected after connecting the HDMI cable since this morning.,Hardware,Medium,Desktop Support,2025-04-17,In Progress
+1048,A user clicked on a phishing link at the office.,Security,Critical,Security Team,2025-07-13,Open
+1049,The application shows an unknown error on startup since this morning.,Software,Medium,Application Support,2025-11-15,Open
+1050,The internet connection drops during video calls.,Network,Medium,Network Team,2025-09-14,In Progress
+1051,Network drives are not reachable for several users.,Network,High,Network Team,2025-09-14,Closed
+1052,The network printer is offline and it affects my daily work.,Printer,High,Desktop Support,2025-06-15,In Progress
+1053,My laptop screen is flickering after restarting the device.,Hardware,Medium,Desktop Support,2025-10-02,In Progress
+1054,A file may have been infected with malware and it affects my daily work.,Security,Critical,Security Team,2025-08-20,In Progress
+1055,The workstation shuts down without warning while connected to the company network.,Hardware,Medium,Desktop Support,2025-12-16,Open
+1056,Email messages are stuck in the outbox during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-03,Open
+1057,I cannot log in to the company portal while connected to the company network.,Access / Accounts,High,Service Desk,2025-05-09,In Progress
+1058,Email messages are stuck in the outbox after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-09-01,In Progress
+1059,The application shows an unknown error on startup at the office.,Software,Medium,Application Support,2025-04-04,Closed
+1060,I need advice about a technical problem after the latest update.,Other,Low,Service Desk,2025-05-23,Open
+1061,I cannot access SharePoint documents since this morning.,Email / Microsoft 365,High,Microsoft 365 Team,2025-03-27,Open
+1062,There may be unauthorized access to my account at the office.,Security,Critical,Security Team,2025-03-16,Open
+1063,There is an unspecified problem with my setup for several users.,Other,High,Service Desk,2025-02-07,In Progress
+1064,The reporting tool crashes when exporting files.,Software,Medium,Application Support,2025-11-18,In Progress
+1065,There may be unauthorized access to my account and it affects my daily work.,Security,Critical,Security Team,2025-09-01,Closed
+1066,I cannot install the latest software update since this morning.,Software,Medium,Application Support,2025-07-19,Open
+1067,The shared mailbox is not visible in Outlook since this morning.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-04-26,In Progress
+1068,I need access to a business application.,Access / Accounts,Medium,Service Desk,2025-06-23,Open
+1069,The VPN disconnects every few minutes during working hours.,Network,High,Network Team,2025-02-05,Closed
+1070,I received a suspicious email asking for my password for several users.,Security,Critical,Security Team,2025-05-11,In Progress
+1071,Internet connection is very slow in the meeting room since this morning.,Network,Medium,Network Team,2025-06-03,Open
+1072,I need help with a general IT request and I need assistance as soon as possible.,Other,High,Service Desk,2025-03-31,Open
+1073,I cannot print PDF documents after restarting the device.,Printer,Medium,Desktop Support,2025-10-30,In Progress
+1074,I need access to a shared folder while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-06-30,Closed
+1075,The browser opened a suspicious website automatically on my laptop.,Security,Critical,Security Team,2025-05-26,In Progress
+1076,I cannot install the latest software update after restarting the device.,Software,Medium,Application Support,2025-06-17,Open
+1077,I need advice about a technical problem for several users.,Other,High,Service Desk,2025-09-07,In Progress
+1078,I need advice about a technical problem since this morning.,Other,Low,Service Desk,2025-11-30,Open
+1079,The external mouse is not working and it affects my daily work.,Hardware,High,Desktop Support,2025-04-21,Closed
+1080,I cannot access SharePoint documents for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-02-24,In Progress
+1081,I need a password reset for my account when working remotely.,Access / Accounts,Medium,Service Desk,2025-11-24,In Progress
+1082,The docking station is not charging my laptop during working hours.,Hardware,Medium,Desktop Support,2025-07-23,In Progress
+1083,I cannot access the HR system while connected to the company network.,Access / Accounts,High,Service Desk,2025-02-24,In Progress
+1084,The shared mailbox is not visible in Outlook for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-11-29,In Progress
+1085,OneDrive shows sync errors after restarting the device.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-01-09,Closed
+1086,The laptop battery drains very quickly and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-12-04,In Progress
+1087,My antivirus detected a threat on the computer since this morning.,Security,Critical,Security Team,2025-12-04,Closed
+1088,Outlook crashes when opening emails after the latest update.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-03-21,Closed
+1089,The docking station is not charging my laptop for several users.,Hardware,High,Desktop Support,2025-05-02,Open
+1090,The internet connection drops during video calls on my laptop.,Network,Medium,Network Team,2025-03-28,In Progress
+1091,There may be unauthorized access to my account and it affects my daily work.,Security,Critical,Security Team,2025-04-23,Closed
+1092,The scanner function is not working during working hours.,Printer,High,Desktop Support,2025-06-03,Open
+1093,The office printer does not respond and it affects my daily work.,Printer,Medium,Desktop Support,2025-04-22,In Progress
+1094,The reporting tool crashes when exporting files and I need assistance as soon as possible.,Software,High,Application Support,2025-05-09,In Progress
+1095,Print jobs remain pending and I need assistance as soon as possible.,Printer,High,Desktop Support,2025-05-05,Open
+1096,The desktop computer does not power on and I need assistance as soon as possible.,Hardware,High,Desktop Support,2025-10-01,Closed
+1097,Several users cannot access the internal portal and I need assistance as soon as possible.,Network,High,Network Team,2025-12-15,Closed
+1098,The CRM application freezes when I open customer records since this morning.,Software,Medium,Application Support,2025-08-27,Closed
+1099,I need access to a business application since this morning.,Access / Accounts,Medium,Service Desk,2025-01-30,In Progress
+1100,I received a suspicious attachment from an unknown sender.,Security,Critical,Security Team,2025-06-02,In Progress
+1101,The laptop battery drains very quickly after the latest update.,Hardware,Medium,Desktop Support,2025-09-02,In Progress
+1102,The application shows an unknown error on startup and it affects my daily work.,Software,Medium,Application Support,2025-06-06,Closed
+1103,Possible malware warning appeared on my workstation and it affects my daily work.,Security,Critical,Security Team,2025-05-19,In Progress
+1104,A business application is running very slowly and it affects my daily work.,Software,Medium,Application Support,2025-04-28,Closed
+1105,The office printer does not respond at the office.,Printer,Medium,Desktop Support,2025-07-16,Open
+1106,The second monitor shows no signal after restarting the device.,Hardware,Medium,Desktop Support,2025-10-17,Open
+1107,The shared mailbox is not visible in Outlook for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-02-12,Closed
+1108,The second monitor shows no signal since this morning.,Hardware,Medium,Desktop Support,2025-02-01,Closed
+1109,Teams meetings do not appear in my calendar during working hours.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-03-21,Closed
+1110,I cannot access the HR system on my laptop.,Access / Accounts,High,Service Desk,2025-05-14,In Progress
+1111,My laptop screen is flickering after the latest update.,Hardware,Medium,Desktop Support,2025-10-16,Closed
+1112,The VPN disconnects every few minutes during working hours.,Network,High,Network Team,2025-02-15,Closed
+1113,The VPN connection fails after login while connected to the company network.,Network,High,Network Team,2025-06-07,Closed
+1114,The second monitor shows no signal during working hours.,Hardware,Medium,Desktop Support,2025-06-18,Open
+1115,My account permissions are incorrect at the office.,Access / Accounts,Medium,Service Desk,2025-10-27,In Progress
+1116,Scanned documents are not being sent by email.,Printer,Medium,Desktop Support,2025-08-17,In Progress
+1117,A file may have been infected with malware on my laptop.,Security,Critical,Security Team,2025-04-16,Closed
+1118,I need access to a business application at the office.,Access / Accounts,Medium,Service Desk,2025-09-11,Open
+1119,I cannot send emails outside the company and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-06-10,Closed
+1120,I need a password reset for my account.,Access / Accounts,Medium,Service Desk,2025-10-15,Open
+1121,I cannot access SharePoint documents and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-07-28,In Progress
+1122,The application is not responding after login while connected to the company network.,Software,Medium,Application Support,2025-04-19,Closed
+1123,The external mouse is not working during working hours.,Hardware,High,Desktop Support,2025-09-19,Open
+1124,I cannot authenticate with my company credentials after the latest update.,Access / Accounts,Medium,Service Desk,2025-01-07,In Progress
+1125,I cannot send emails outside the company when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-04-13,In Progress
+1126,I cannot access SharePoint documents for several users.,Email / Microsoft 365,High,Microsoft 365 Team,2025-02-23,In Progress
+1127,The application is not responding after login for several users.,Software,High,Application Support,2025-12-14,Closed
+1128,OneDrive shows sync errors and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-05,In Progress
+1129,I need access to a shared folder at the office.,Access / Accounts,Medium,Service Desk,2025-04-06,Closed
+1130,The CRM application freezes when I open customer records after the latest update.,Software,Medium,Application Support,2025-08-16,Open
+1131,Network drives are not reachable at the office.,Network,High,Network Team,2025-10-11,In Progress
+1132,I need access to a business application on my laptop.,Access / Accounts,Medium,Service Desk,2025-01-08,Open
+1133,I cannot log in to the company portal at the office.,Access / Accounts,High,Service Desk,2025-11-12,In Progress
+1134,The workstation shuts down without warning after the latest update.,Hardware,Medium,Desktop Support,2025-08-24,In Progress
+1135,My laptop screen is flickering for several users.,Hardware,High,Desktop Support,2025-06-21,Open
+1136,Internet connection is very slow in the meeting room when working remotely.,Network,Medium,Network Team,2025-10-03,Open
+1137,A business application is running very slowly since this morning.,Software,Medium,Application Support,2025-11-24,Closed
+1138,The second monitor shows no signal while connected to the company network.,Hardware,Medium,Desktop Support,2025-07-25,Open
+1139,I need general support from the IT department when working remotely.,Other,Low,Service Desk,2025-04-15,Open
+1140,I need access to a shared folder at the office.,Access / Accounts,Medium,Service Desk,2025-11-05,In Progress
+1141,The printer queue is stuck after the latest update.,Printer,Medium,Desktop Support,2025-03-29,Closed
+1142,The browser opened a suspicious website automatically while connected to the company network.,Security,Critical,Security Team,2025-06-22,In Progress
+1143,There is an unspecified problem with my setup at the office.,Other,Medium,Service Desk,2025-11-16,In Progress
+1144,I cannot connect to the office WiFi since this morning.,Network,Medium,Network Team,2025-05-05,Closed
+1145,The scanner function is not working after restarting the device.,Printer,High,Desktop Support,2025-07-06,Closed
+1146,Microsoft Teams does not sync my calendar when working remotely.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-04-30,Open
+1147,Internet connection is very slow in the meeting room since this morning.,Network,Medium,Network Team,2025-07-01,In Progress
+1148,I need access to a shared folder while connected to the company network.,Access / Accounts,Medium,Service Desk,2026-01-01,Open
+1149,I need access to a business application at the office.,Access / Accounts,Medium,Service Desk,2025-10-27,Open
+1150,Outlook search does not return results.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-02-28,Closed
+1151,I need general support from the IT department since this morning.,Other,Low,Service Desk,2025-06-10,Closed
+1152,I need general support from the IT department and it affects my daily work.,Other,Low,Service Desk,2025-05-05,Open
+1153,The corporate wireless network is unavailable when working remotely.,Network,Medium,Network Team,2025-09-10,Open
+1154,I cannot send emails outside the company at the office.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-11-24,In Progress
+1155,I cannot access SharePoint documents on my laptop.,Email / Microsoft 365,High,Microsoft 365 Team,2025-08-05,Closed
+1156,The system reported a possible security incident since this morning.,Security,Critical,Security Team,2025-03-09,Open
+1157,My MFA code is not accepted on my laptop.,Access / Accounts,Medium,Service Desk,2025-01-19,In Progress
+1158,The accounting software closes unexpectedly after restarting the device.,Software,Medium,Application Support,2025-05-06,Closed
+1159,My user permissions are missing after role change after the latest update.,Access / Accounts,Medium,Service Desk,2025-05-28,Open
+1160,I have a technical question about my workstation and I need assistance as soon as possible.,Other,High,Service Desk,2025-05-29,In Progress
+1161,I cannot access internal network drives and I need assistance as soon as possible.,Network,High,Network Team,2025-02-04,Open
+1162,The browser opened a suspicious website automatically for several users.,Security,Critical,Security Team,2025-09-23,Open
+1163,The internet connection drops during video calls.,Network,Medium,Network Team,2025-04-03,In Progress
+1164,My account is locked after multiple login attempts while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-09-17,In Progress
+1165,I need help with a general IT request and I need assistance as soon as possible.,Other,High,Service Desk,2025-05-15,In Progress
+1166,A user clicked on a phishing link and it affects my daily work.,Security,Critical,Security Team,2025-02-23,In Progress
+1167,I cannot install the latest software update during working hours.,Software,Medium,Application Support,2025-01-14,Closed
+1168,The monitor is not detected after connecting the HDMI cable while connected to the company network.,Hardware,Medium,Desktop Support,2025-12-09,Open
+1169,There is an unusual login alert on my account and it affects my daily work.,Security,High,Security Team,2025-11-10,Open
+1170,I am not sure which system is causing the issue after the latest update.,Other,Low,Service Desk,2025-08-01,In Progress
+1171,The system reported a possible security incident after restarting the device.,Security,Critical,Security Team,2025-10-19,Closed
+1172,The CRM application freezes when I open customer records.,Software,Medium,Application Support,2025-02-17,Closed
+1173,A user clicked on a phishing link since this morning.,Security,Critical,Security Team,2025-06-22,In Progress
+1174,The printer shows a paper jam error during working hours.,Printer,Medium,Desktop Support,2025-03-30,In Progress
+1175,The laptop fan is very loud when working remotely.,Hardware,Medium,Desktop Support,2025-05-19,In Progress
+1176,I need a password reset for my account when working remotely.,Access / Accounts,Medium,Service Desk,2025-09-15,Closed
+1177,Outlook search does not return results and I need assistance as soon as possible.,Email / Microsoft 365,High,Microsoft 365 Team,2025-08-30,Open
+1178,I cannot authenticate with my company credentials while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-09-30,Open
+1179,Teams meetings do not appear in my calendar and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-02-23,Closed
+1180,I need assistance with an unclear technical issue on my laptop.,Other,Medium,Service Desk,2025-11-16,Closed
+1181,I need access to a business application when working remotely.,Access / Accounts,Medium,Service Desk,2025-05-25,In Progress
+1182,My laptop screen is flickering after restarting the device.,Hardware,Medium,Desktop Support,2025-09-04,Closed
+1183,Outlook crashes when opening emails.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-05-25,Open
+1184,I cannot connect to the office WiFi during working hours.,Network,Medium,Network Team,2025-12-10,In Progress
+1185,I need general support from the IT department after restarting the device.,Other,Low,Service Desk,2025-06-01,Open
+1186,I cannot install the latest software update while connected to the company network.,Software,Medium,Application Support,2025-07-21,Open
+1187,The corporate wireless network is unavailable while connected to the company network.,Network,Medium,Network Team,2025-07-24,Closed
+1188,I cannot log in to the company portal while connected to the company network.,Access / Accounts,High,Service Desk,2025-06-30,Closed
+1189,I need guidance on using an internal system after restarting the device.,Other,Low,Service Desk,2025-04-07,Closed
+1190,Network drives are not reachable during working hours.,Network,High,Network Team,2025-11-01,Closed
+1191,The latest update caused the program to stop working since this morning.,Software,Medium,Application Support,2025-05-08,Open
+1192,The printer queue is stuck after restarting the device.,Printer,Medium,Desktop Support,2025-09-13,In Progress
+1193,The corporate wireless network is unavailable for several users.,Network,High,Network Team,2025-03-24,Closed
+1194,The corporate wireless network is unavailable after the latest update.,Network,Medium,Network Team,2025-11-18,Closed
+1195,The workstation shuts down without warning while connected to the company network.,Hardware,Medium,Desktop Support,2025-02-09,In Progress
+1196,Outlook crashes when opening emails and it affects my daily work.,Email / Microsoft 365,Medium,Microsoft 365 Team,2025-12-13,Closed
+1197,I need assistance with an unclear technical issue.,Other,Medium,Service Desk,2025-03-25,In Progress
+1198,My account is locked after multiple login attempts while connected to the company network.,Access / Accounts,Medium,Service Desk,2025-06-20,Closed
+1199,I cannot print PDF documents while connected to the company network.,Printer,Medium,Desktop Support,2025-11-21,In Progress
+1200,The desktop computer does not power on during working hours.,Hardware,Medium,Desktop Support,2025-06-21,Closed
